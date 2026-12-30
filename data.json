@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "updatedAtUtc": "2026-12-30T16:25:16Z",
+    "snapshotDate": "Dec 30, 2026",
+    "seasonLabel": "2026\u201327",
+    "seasonTableKey": "2026-27*",
+    "lastGame": "Thru Dec 29 @ UTA (L 2\u20135)",
+    "nextGame": "Fri, Jan 1 @ ANA",
+    "source": "NHL Web API (api-web.nhle.com)"
+  },
+  "njd": {
+    "gp": 41,
+    "remGp": 41,
+    "w": 27,
+    "l": 14,
+    "otl": 0,
+    "pts": 54,
+    "ptsPct": 0.659,
+    "pacePts": 108,
+    "gf": 156,
+    "ga": 120,
+    "gfg": 3.8,
+    "gag": 2.93,
+    "diff": 36,
+    "divRank": 2,
+    "divRankOrdinal": "2nd",
+    "streak": "L5",
+    "gfRank": 2,
+    "gfRankOrdinal": "2nd",
+    "gaRank": 12,
+    "gaRankOrdinal": "12th",
+    "diffRank": 3,
+    "diffRankOrdinal": "3rd",
+    "ptsPctRank": 6,
+    "ptsPctRankOrdinal": "6th"
+  },
+  "metroStandings": [
+    {
+      "rk": 1,
+      "abbr": "CAR",
+      "name": "Carolina Hurricanes",
+      "gp": 39,
+      "w": 30,
+      "l": 6,
+      "otl": 3,
+      "pts": 63,
+      "diff": 79,
+      "isNJD": false
+    },
+    {
+      "rk": 2,
+      "abbr": "NJD",
+      "name": "New Jersey Devils",
+      "gp": 41,
+      "w": 27,
+      "l": 14,
+      "otl": 0,
+      "pts": 54,
+      "diff": 36,
+      "isNJD": true
+    },
+    {
+      "rk": 3,
+      "abbr": "NYI",
+      "name": "New York Islanders",
+      "gp": 39,
+      "w": 19,
+      "l": 13,
+      "otl": 7,
+      "pts": 45,
+      "diff": 2,
+      "isNJD": false
+    },
+    {
+      "rk": 4,
+      "abbr": "NYR",
+      "name": "New York Rangers",
+      "gp": 40,
+      "w": 21,
+      "l": 16,
+      "otl": 3,
+      "pts": 45,
+      "diff": -10,
+      "isNJD": false
+    },
+    {
+      "rk": 5,
+      "abbr": "WSH",
+      "name": "Washington Capitals",
+      "gp": 36,
+      "w": 21,
+      "l": 15,
+      "otl": 0,
+      "pts": 42,
+      "diff": 13,
+      "isNJD": false
+    },
+    {
+      "rk": 6,
+      "abbr": "CBJ",
+      "name": "Columbus Blue Jackets",
+      "gp": 39,
+      "w": 19,
+      "l": 18,
+      "otl": 2,
+      "pts": 40,
+      "diff": -18,
+      "isNJD": false
+    },
+    {
+      "rk": 7,
+      "abbr": "PHI",
+      "name": "Philadelphia Flyers",
+      "gp": 41,
+      "w": 15,
+      "l": 19,
+      "otl": 7,
+      "pts": 37,
+      "diff": -19,
+      "isNJD": false
+    },
+    {
+      "rk": 8,
+      "abbr": "PIT",
+      "name": "Pittsburgh Penguins",
+      "gp": 39,
+      "w": 15,
+      "l": 21,
+      "otl": 3,
+      "pts": 33,
+      "diff": -21,
+      "isNJD": false
+    }
+  ],
+  "skaters": [
+    {
+      "name": "Jack Hughes",
+      "pos": "C",
+      "group": "F",
+      "gp": 41,
+      "g": 18,
+      "a": 34,
+      "pts": 52,
+      "pm": 17,
+      "pgp": 1.27
+    },
+    {
+      "name": "Arseny Gritsyuk",
+      "pos": "RW",
+      "group": "F",
+      "gp": 41,
+      "g": 16,
+      "a": 22,
+      "pts": 38,
+      "pm": 19,
+      "pgp": 0.93
+    },
+    {
+      "name": "Nico Hischier",
+      "pos": "C",
+      "group": "F",
+      "gp": 41,
+      "g": 20,
+      "a": 16,
+      "pts": 36,
+      "pm": 13,
+      "pgp": 0.88
+    },
+    {
+      "name": "Timo Meier",
+      "pos": "RW",
+      "group": "F",
+      "gp": 41,
+      "g": 16,
+      "a": 13,
+      "pts": 29,
+      "pm": 9,
+      "pgp": 0.71
+    },
+    {
+      "name": "Luke Hughes",
+      "pos": "D",
+      "group": "D",
+      "gp": 40,
+      "g": 14,
+      "a": 15,
+      "pts": 29,
+      "pm": 27,
+      "pgp": 0.72
+    },
+    {
+      "name": "Luke Evangelista",
+      "pos": "RW",
+      "group": "F",
+      "gp": 38,
+      "g": 9,
+      "a": 20,
+      "pts": 29,
+      "pm": 11,
+      "pgp": 0.76
+    },
+    {
+      "name": "Jesper Bratt",
+      "pos": "LW",
+      "group": "F",
+      "gp": 36,
+      "g": 4,
+      "a": 22,
+      "pts": 26,
+      "pm": 4,
+      "pgp": 0.72
+    },
+    {
+      "name": "Connor Brown",
+      "pos": "RW",
+      "group": "F",
+      "gp": 33,
+      "g": 14,
+      "a": 11,
+      "pts": 25,
+      "pm": 13,
+      "pgp": 0.76
+    },
+    {
+      "name": "Dougie Hamilton",
+      "pos": "D",
+      "group": "D",
+      "gp": 41,
+      "g": 3,
+      "a": 15,
+      "pts": 18,
+      "pm": 1,
+      "pgp": 0.44
+    },
+    {
+      "name": "Jesper Boqvist",
+      "pos": "C",
+      "group": "F",
+      "gp": 39,
+      "g": 8,
+      "a": 8,
+      "pts": 16,
+      "pm": 5,
+      "pgp": 0.41
+    },
+    {
+      "name": "Evan Rodrigues",
+      "pos": "C",
+      "group": "F",
+      "gp": 39,
+      "g": 8,
+      "a": 7,
+      "pts": 15,
+      "pm": -10,
+      "pgp": 0.38
+    },
+    {
+      "name": "Jonas Siegenthaler",
+      "pos": "D",
+      "group": "D",
+      "gp": 41,
+      "g": 1,
+      "a": 13,
+      "pts": 14,
+      "pm": 13,
+      "pgp": 0.34
+    },
+    {
+      "name": "Anthony Mantha",
+      "pos": "RW",
+      "group": "F",
+      "gp": 26,
+      "g": 6,
+      "a": 5,
+      "pts": 11,
+      "pm": -8,
+      "pgp": 0.42
+    },
+    {
+      "name": "Brett Pesce",
+      "pos": "D",
+      "group": "D",
+      "gp": 28,
+      "g": 1,
+      "a": 10,
+      "pts": 11,
+      "pm": 19,
+      "pgp": 0.39
+    },
+    {
+      "name": "Cody Glass",
+      "pos": "C",
+      "group": "F",
+      "gp": 34,
+      "g": 3,
+      "a": 6,
+      "pts": 9,
+      "pm": 4,
+      "pgp": 0.26
+    },
+    {
+      "name": "Declan Chisholm",
+      "pos": "D",
+      "group": "D",
+      "gp": 38,
+      "g": 4,
+      "a": 4,
+      "pts": 8,
+      "pm": 5,
+      "pgp": 0.21
+    },
+    {
+      "name": "Lenni Hameenaho",
+      "pos": "RW",
+      "group": "F",
+      "gp": 10,
+      "g": 2,
+      "a": 6,
+      "pts": 8,
+      "pm": 5,
+      "pgp": 0.8
+    },
+    {
+      "name": "Amadeus Lombardi",
+      "pos": "C",
+      "group": "F",
+      "gp": 32,
+      "g": 0,
+      "a": 7,
+      "pts": 7,
+      "pm": -2,
+      "pgp": 0.22
+    },
+    {
+      "name": "Stefan Noesen",
+      "pos": "RW",
+      "group": "F",
+      "gp": 21,
+      "g": 3,
+      "a": 2,
+      "pts": 5,
+      "pm": 0,
+      "pgp": 0.24
+    },
+    {
+      "name": "Dawson Mercer",
+      "pos": "C",
+      "group": "F",
+      "gp": 10,
+      "g": 0,
+      "a": 4,
+      "pts": 4,
+      "pm": -2,
+      "pgp": 0.4
+    }
+  ],
+  "goalies": [
+    {
+      "num": "37",
+      "name": "Connor Hellebuyck",
+      "gp": 23,
+      "w": 16,
+      "l": 6,
+      "otl": 0,
+      "gaa": 2.57,
+      "svPct": 0.901,
+      "so": 1
+    },
+    {
+      "num": "34",
+      "name": "Jake Allen",
+      "gp": 15,
+      "w": 9,
+      "l": 6,
+      "otl": 0,
+      "gaa": 3.3,
+      "svPct": 0.875,
+      "so": 0
+    },
+    {
+      "num": "--",
+      "name": "Nico Daws",
+      "gp": 4,
+      "w": 2,
+      "l": 2,
+      "otl": 0,
+      "gaa": 2.78,
+      "svPct": 0.872,
+      "so": 0
+    }
+  ],
+  "nhlStarCards": [
+    {
+      "num": "86",
+      "name": "Jack Hughes",
+      "role": "C \u00b7 Team Scoring Leader",
+      "cat": "F",
+      "statLine": "41 GP | 18 G, 34 A, 52 PTS (+17)",
+      "ranks": [
+        {
+          "label": "T-6th NHL Points (52)",
+          "gold": true
+        },
+        {
+          "label": "T-10th NHL Assists (34)",
+          "gold": true
+        },
+        {
+          "label": "T-21st NHL Goals (18)",
+          "gold": false
+        },
+        {
+          "label": "T-25th NHL +/- (+17)",
+          "gold": false
+        }
+      ],
+      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 1.27 P/GP"
+    },
+    {
+      "num": "81",
+      "name": "Arseny Gritsyuk",
+      "role": "RW \u00b7 Top-Six Catalyst",
+      "cat": "F",
+      "statLine": "41 GP | 16 G, 22 A, 38 PTS (+19)",
+      "ranks": [
+        {
+          "label": "T-42nd NHL Points (38)",
+          "gold": false
+        },
+        {
+          "label": "T-31st NHL Goals (16)",
+          "gold": false
+        },
+        {
+          "label": "T-19th NHL +/- (+19)",
+          "gold": false
+        }
+      ],
+      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.93 P/GP"
+    },
+    {
+      "num": "13",
+      "name": "Nico Hischier",
+      "role": "C \u00b7 Core Forward",
+      "cat": "F",
+      "statLine": "41 GP | 20 G, 16 A, 36 PTS (+13)",
+      "ranks": [
+        {
+          "label": "T-11th NHL Goals (20)",
+          "gold": true
+        },
+        {
+          "label": "T-8th NHL PP Goals (8)",
+          "gold": true
+        },
+        {
+          "label": "T-50th NHL Points (36)",
+          "gold": false
+        }
+      ],
+      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.88 P/GP"
+    },
+    {
+      "num": "43",
+      "name": "Luke Hughes",
+      "role": "D \u00b7 Top Defenseman",
+      "cat": "D",
+      "statLine": "40 GP | 14 G, 15 A, 29 PTS (+27)",
+      "ranks": [
+        {
+          "label": "T-6th NHL +/- (+27)",
+          "gold": true
+        }
+      ],
+      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.72 P/GP"
+    },
+    {
+      "num": "37",
+      "name": "Connor Hellebuyck",
+      "role": "G \u00b7 Starting Goalie",
+      "cat": "G",
+      "statLine": "23 GP | 16-6-0 | 2.57 GAA | .901 SV% | 1 SO",
+      "ranks": [
+        {
+          "label": "T-7th NHL Wins (16)",
+          "gold": true
+        },
+        {
+          "label": "15th NHL GAA (2.57)",
+          "gold": true
+        },
+        {
+          "label": "19th NHL SV% (.901)",
+          "gold": false
+        }
+      ],
+      "benchmark": "NHL #1 Wins: Wallstedt (20) \u00b7 NJD #1 Starter (23 GP)"
+    },
+    {
+      "num": "28",
+      "name": "Timo Meier",
+      "role": "RW \u00b7 Key Contributor",
+      "cat": "F",
+      "statLine": "41 GP | 16 G, 13 A, 29 PTS (+9)",
+      "ranks": [
+        {
+          "label": "T-31st NHL Goals (16)",
+          "gold": false
+        }
+      ],
+      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.71 P/GP"
+    }
+  ],
+  "nhlBenchmarks": {
+    "points": {
+      "title": "Devils vs. NHL Leader Benchmark \u2014 NHL Points Race",
+      "sub": "Live NHL points leaderboard with NJ Devils highlighted in Devils Red (#CE1126).",
+      "unit": "PTS",
+      "items": [
+        {
+          "label": "Connor McDavid (EDM)",
+          "val": 87,
+          "njd": false
+        },
+        {
+          "label": "Leon Draisaitl (EDM)",
+          "val": 73,
+          "njd": false
+        },
+        {
+          "label": "Evan Bouchard (EDM)",
+          "val": 59,
+          "njd": false
+        },
+        {
+          "label": "Kirill Kaprizov (MIN)",
+          "val": 58,
+          "njd": false
+        },
+        {
+          "label": "Macklin Celebrini (SJS)",
+          "val": 58,
+          "njd": false
+        },
+        {
+          "label": "Sebastian Aho (CAR)",
+          "val": 52,
+          "njd": false
+        },
+        {
+          "label": "Jack Hughes (NJD)",
+          "val": 52,
+          "njd": true
+        },
+        {
+          "label": "Kyle Connor (WPG)",
+          "val": 48,
+          "njd": false
+        }
+      ]
+    },
+    "dgoals": {
+      "title": "Devils vs. NHL Leader Benchmark \u2014 Defensemen Goals Race",
+      "sub": "Top goal-scoring NHL defensemen compared directly against New Jersey's blue line.",
+      "unit": "G",
+      "items": [
+        {
+          "label": "Evan Bouchard (EDM)",
+          "val": 15,
+          "njd": false
+        },
+        {
+          "label": "Cole Hutson (WSH)",
+          "val": 14,
+          "njd": false
+        },
+        {
+          "label": "Luke Hughes (NJD)",
+          "val": 14,
+          "njd": true
+        },
+        {
+          "label": "Matthew Schaefer (NYI)",
+          "val": 13,
+          "njd": false
+        },
+        {
+          "label": "Devon Toews (COL)",
+          "val": 12,
+          "njd": false
+        },
+        {
+          "label": "Quinn Hughes (MIN)",
+          "val": 10,
+          "njd": false
+        }
+      ]
+    },
+    "gwg": {
+      "title": "Devils vs. NHL Leader Benchmark \u2014 Game-Winning Goals",
+      "sub": "Clutch NHL leaders in game-winning goals across the 32-team league.",
+      "unit": "GWG",
+      "items": [
+        {
+          "label": "Leon Draisaitl (EDM)",
+          "val": 32,
+          "njd": false
+        },
+        {
+          "label": "Cutter Gauthier (ANA)",
+          "val": 32,
+          "njd": false
+        },
+        {
+          "label": "Connor McDavid (EDM)",
+          "val": 28,
+          "njd": false
+        },
+        {
+          "label": "Kyle Connor (WPG)",
+          "val": 27,
+          "njd": false
+        },
+        {
+          "label": "Tage Thompson (BUF)",
+          "val": 24,
+          "njd": false
+        },
+        {
+          "label": "Kirill Kaprizov (MIN)",
+          "val": 23,
+          "njd": false
+        },
+        {
+          "label": "Wyatt Johnston (DAL)",
+          "val": 21,
+          "njd": false
+        },
+        {
+          "label": "Nico Hischier (NJD)",
+          "val": 20,
+          "njd": true
+        }
+      ]
+    },
+    "wins": {
+      "title": "Devils vs. NHL Leader Benchmark \u2014 Goalie Wins Race",
+      "sub": "League-wide goaltending wins leaders alongside New Jersey's starter.",
+      "unit": "W",
+      "items": [
+        {
+          "label": "Jesper Wallstedt (MIN)",
+          "val": 20,
+          "njd": false
+        },
+        {
+          "label": "Pyotr Kochetkov (CAR)",
+          "val": 20,
+          "njd": false
+        },
+        {
+          "label": "Jake Oettinger (DAL)",
+          "val": 19,
+          "njd": false
+        },
+        {
+          "label": "Linus Ullmark (OTT)",
+          "val": 19,
+          "njd": false
+        },
+        {
+          "label": "Devon Levi (EDM)",
+          "val": 19,
+          "njd": false
+        },
+        {
+          "label": "Logan Thompson (WSH)",
+          "val": 17,
+          "njd": false
+        },
+        {
+          "label": "Connor Hellebuyck (NJD)",
+          "val": 16,
+          "njd": true
+        }
+      ]
+    }
+  }
+}
