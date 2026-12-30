@@ -12,7 +12,7 @@ An interactive, zero-backend NHL analytics dashboard and Monte Carlo playoff sim
 
 ## Preview
 
-preview.png
+![NJ Devils Dashboard](preview.png)
 
 
 ---
