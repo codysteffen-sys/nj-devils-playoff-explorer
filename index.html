@@ -206,21 +206,21 @@
       <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
         <span class="inline-flex items-center gap-1.5 font-extrabold tracking-wider uppercase text-[#CE1126]">
           <span class="w-2 h-2 rounded-full bg-[#CE1126] animate-pulse"></span>
-          NJD 2026–27
+          <span id="ticker-season-lbl">NJD 2026–27</span>
         </span>
-        <span class="text-slate-300"><strong class="text-white">27-14-0</strong> &bull; <strong class="text-white">54 PTS</strong> (2nd Metro)</span>
+        <span id="ticker-record" class="text-slate-300"><strong class="text-white">27-14-0</strong> &bull; <strong class="text-white">54 PTS</strong> (2nd Metro)</span>
         <span class="hidden sm:inline text-slate-500">|</span>
-        <span class="text-slate-300">41 GP / <strong class="text-white">41 Left</strong></span>
+        <span id="ticker-gp" class="text-slate-300">41 GP / <strong class="text-white">41 Left</strong></span>
         <span class="hidden md:inline text-slate-500">|</span>
-        <span class="hidden md:inline text-slate-300">154 GF (2nd NHL) / 120 GA (<strong class="text-emerald-400">+34</strong>)</span>
+        <span id="ticker-goals" class="hidden md:inline text-slate-300">154 GF (2nd NHL) / 120 GA (<strong class="text-emerald-400">+34</strong>)</span>
         <span class="hidden lg:inline text-slate-500">|</span>
-        <span class="hidden lg:inline text-slate-300">Next: <strong class="text-white">Fri, Jan 1 vs. ANA</strong></span>
+        <span id="ticker-next" class="hidden lg:inline text-slate-300">Next: <strong class="text-white">Fri, Jan 1 vs. ANA</strong></span>
       </div>
       <div class="flex items-center gap-2.5">
-        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/35">
+        <span id="ticker-streak" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/35">
           Streak: L5
         </span>
-        <span class="text-[11px] text-slate-400 hidden sm:inline">Thru Dec 29 @ UTA (L 2–5)</span>
+        <span id="ticker-last-game" class="text-[11px] text-slate-400 hidden sm:inline">Thru Dec 29 @ UTA (L 2–5)</span>
       </div>
     </div>
   </div>
@@ -234,19 +234,22 @@
           <svg viewBox="0 0 64 64" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NJD Emblem">
             <circle cx="32" cy="32" r="26" fill="#0B0C0E" stroke="#FFFFFF" stroke-width="2.2"/>
             <circle cx="32" cy="32" r="22" stroke="#CE1126" stroke-width="2.5"/>
-            <!-- Geometric Horns -->
             <path d="M18 19L23 24M46 19L41 24" stroke="#CE1126" stroke-width="2.8" stroke-linecap="round"/>
-            <!-- NJD Monogram -->
             <text x="32" y="37" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="900" font-size="15.5" letter-spacing="0.5">NJD</text>
-            <!-- Subtle Puck Accent -->
             <rect x="24" y="42" width="16" height="3.2" rx="1.6" fill="#CE1126"/>
           </svg>
         </div>
         <div>
-          <h1 class="text-xl sm:text-2xl font-black tracking-tight text-main">
-            NJ Devils Analytics &amp; Playoff Odds Explorer
-          </h1>
-          <p class="text-xs sm:text-sm text-sub mt-0.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-xl sm:text-2xl font-black tracking-tight text-main">
+              NJ Devils Analytics &amp; Playoff Odds Explorer
+            </h1>
+            <span id="live-feed-badge" class="hidden inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-emerald-500/15 text-emerald-500 border border-emerald-500/35">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              Auto-Synced
+            </span>
+          </div>
+          <p id="header-subtitle" class="text-xs sm:text-sm text-sub mt-0.5">
             Interactive Monte Carlo Playoff Simulator &amp; Multi-Season Dashboard &bull; Snapshot: Dec 30, 2026
           </p>
         </div>
@@ -339,7 +342,7 @@
           </div>
           <div class="mt-2 flex items-baseline gap-2">
             <span id="kpi-pts-needed" class="text-3xl sm:text-4xl font-black text-main">41</span>
-            <span class="text-xs font-semibold text-sub">pts in 41 GP</span>
+            <span id="kpi-rem-gp-lbl" class="text-xs font-semibold text-sub">pts in 41 GP</span>
           </div>
           <p id="kpi-clinch-record" class="mt-2 text-xs text-sub">Needs <strong class="text-main">.500 P%</strong> (~20-20-1)</p>
         </div>
@@ -351,10 +354,10 @@
             <span id="kpi-pace-delta" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-500/15 text-sub border border-hairline">0.0 pts</span>
           </div>
           <div class="mt-2 flex items-baseline gap-2">
-            <span class="text-3xl sm:text-4xl font-black text-main">108</span>
+            <span id="kpi-actual-pace" class="text-3xl sm:text-4xl font-black text-main">108</span>
             <span class="text-xs font-semibold text-sub">pts pace</span>
           </div>
-          <p class="mt-2 text-xs text-sub">54 pts in 41 GP (<strong class="text-main">.659 P%</strong>)</p>
+          <p id="kpi-actual-summary" class="mt-2 text-xs text-sub">54 pts in 41 GP (<strong class="text-main">.659 P%</strong>)</p>
         </div>
       </div>
 
@@ -394,10 +397,10 @@
           <div>
             <!-- Mode Switcher Pill -->
             <div class="grid grid-cols-2 gap-1 p-1 rounded-xl surface-input mb-5">
-              <button id="mode-btn-mc" onclick="setSimMode('mc')" class="py-2 px-2.5 rounded-lg text-xs font-bold btn-devils transition-all">
+              <button id="mode-btn-mc" onclick="setSimMode('mc')" class="py-2 px-2.5 rounded-lg text-xs font-bold btn-devils transition-all cursor-pointer">
                 Pythagorean Monte Carlo
               </button>
-              <button id="mode-btn-record" onclick="setSimMode('record')" class="py-2 px-2.5 rounded-lg text-xs font-semibold text-sub hover:text-main transition-all">
+              <button id="mode-btn-record" onclick="setSimMode('record')" class="py-2 px-2.5 rounded-lg text-xs font-semibold text-sub hover:text-main transition-all cursor-pointer">
                 Quick Record Tester
               </button>
             </div>
@@ -412,7 +415,7 @@
                 </div>
                 <input id="slider-gf" type="range" min="2.00" max="4.50" step="0.01" value="3.76" />
                 <div class="flex justify-between text-[10px] text-dim mt-1">
-                  <span>2.00</span><span>3.76 (Actual)</span><span>4.50</span>
+                  <span>2.00</span><span id="slider-gf-actual-lbl">3.76 (Actual)</span><span>4.50</span>
                 </div>
               </div>
 
@@ -424,7 +427,7 @@
                 </div>
                 <input id="slider-ga" type="range" min="2.00" max="4.20" step="0.01" value="2.93" />
                 <div class="flex justify-between text-[10px] text-dim mt-1">
-                  <span>2.00</span><span>2.93 (Actual)</span><span>4.20</span>
+                  <span>2.00</span><span id="slider-ga-actual-lbl">2.93 (Actual)</span><span>4.20</span>
                 </div>
               </div>
 
@@ -464,8 +467,8 @@
               <div class="pt-4 border-t border-hairline">
                 <h3 class="text-[11px] font-bold uppercase tracking-wider text-sub mb-2.5">One-Click Scenario Presets</h3>
                 <div class="flex flex-wrap gap-1.5">
-                  <button onclick="applyPreset(3.76, 2.93)" class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold surface-elevated hover:border-[#CE1126] text-main transition cursor-pointer">
-                    2026–27 Current Pace
+                  <button onclick="resetToActual()" class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold surface-elevated hover:border-[#CE1126] text-main transition cursor-pointer">
+                    Current Season Pace
                   </button>
                   <button onclick="applyPreset(3.55, 2.76)" class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold surface-elevated hover:border-[#CE1126] text-main transition cursor-pointer">
                     2022–23 Franchise 112-Pt Surge
@@ -482,7 +485,7 @@
 
             <!-- MODE B: QUICK RECORD TESTER (ClinchSports-Style) -->
             <div id="panel-mode-record" class="hidden space-y-4 tabular-nums">
-              <p class="text-xs text-sub">
+              <p id="rec-intro-text" class="text-xs text-sub">
                 Test any exact W-L-OTL finish across New Jersey's final <strong class="text-main">41 games</strong> starting from 54 points.
               </p>
 
@@ -507,7 +510,7 @@
               <!-- Auto-Calculated Regulation Losses & Final Record Card -->
               <div class="surface-elevated rounded-xl p-4 space-y-2.5">
                 <div class="flex justify-between text-xs">
-                  <span class="text-sub">Remaining Record (41 GP):</span>
+                  <span id="rec-rem-gp-title" class="text-sub">Remaining Record (41 GP):</span>
                   <strong id="rec-rem-str" class="text-main">24-13-4 (52 pts)</strong>
                 </div>
                 <div class="flex justify-between text-xs">
@@ -521,7 +524,7 @@
                 <div class="flex justify-between items-center pt-2 border-t border-hairline">
                   <span class="text-xs font-semibold text-sub">vs. Playoff Cutoff (<span id="rec-cutoff-lbl">95</span> pts):</span>
                   <div class="flex items-center gap-2">
-                    <strong id="rec-margin" class="text-sm text-emerald-500">+10 pts</strong>
+                    <strong id="rec-margin" class="text-sm text-emerald-500">+11 pts</strong>
                     <span id="rec-verdict-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30">IN PLAYOFFS</span>
                   </div>
                 </div>
@@ -556,7 +559,7 @@
         <div class="px-5 py-4 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 class="text-base font-extrabold text-main">Metropolitan Division Standings Snapshot</h2>
-            <p class="text-xs text-sub">Official standings as of Dec 29, 2026 &bull; Top 3 teams clinch automatic Metro berths</p>
+            <p id="metro-subtitle" class="text-xs text-sub">Official standings as of Dec 29, 2026 &bull; Top 3 teams clinch automatic Metro berths</p>
           </div>
           <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full surface-elevated text-sub">Points % Bar Visualized</span>
         </div>
@@ -580,7 +583,7 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TAB 2: TOP DEVILS VS. THE NHL (NEW FEATURED SECTION)                  -->
+    <!-- TAB 2: TOP DEVILS VS. THE NHL                                         -->
     <!-- ===================================================================== -->
     <section id="tab-nhl-ranks" class="tab-panel hidden space-y-6">
 
@@ -593,7 +596,7 @@
           <h2 class="text-lg sm:text-xl font-black text-main">
             Where New Jersey's Stars Rank Across the 32-Team NHL
           </h2>
-          <p class="text-xs sm:text-sm text-sub mt-0.5">
+          <p id="nhl-ranks-subtitle" class="text-xs sm:text-sm text-sub mt-0.5">
             Through Dec 29, 2026 &middot; 41 GP &bull; Comparing Devils leaders against the NHL's best.
           </p>
         </div>
@@ -610,29 +613,29 @@
         <div class="surface-card rounded-2xl p-4 border-t-2 border-t-[#CE1126]">
           <div class="text-[11px] font-bold uppercase tracking-wider text-sub">NHL Goals For</div>
           <div class="mt-1 flex items-baseline justify-between">
-            <span class="text-2xl sm:text-3xl font-black text-[#CE1126]">2nd</span>
-            <span class="text-xs font-bold text-main">154 GF (3.76/G)</span>
+            <span id="team-rk-gf" class="text-2xl sm:text-3xl font-black text-[#CE1126]">2nd</span>
+            <span id="team-val-gf" class="text-xs font-bold text-main">154 GF (3.76/G)</span>
           </div>
         </div>
         <div class="surface-card rounded-2xl p-4 border-t-2 border-t-emerald-500">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-sub">NHL 5v5 xGF%</div>
+          <div id="team-lbl-diff" class="text-[11px] font-bold uppercase tracking-wider text-sub">NHL Goal Diff</div>
           <div class="mt-1 flex items-baseline justify-between">
-            <span class="text-2xl sm:text-3xl font-black text-emerald-500">4th</span>
-            <span class="text-xs font-bold text-main">54.6% Share</span>
+            <span id="team-rk-diff" class="text-2xl sm:text-3xl font-black text-emerald-500">4th</span>
+            <span id="team-val-diff" class="text-xs font-bold text-main">+34 Diff</span>
           </div>
         </div>
         <div class="surface-card rounded-2xl p-4 border-t-2 border-t-amber-500">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-sub">NHL Playoff Odds</div>
+          <div id="team-lbl-ptspct" class="text-[11px] font-bold uppercase tracking-wider text-sub">NHL Points %</div>
           <div class="mt-1 flex items-baseline justify-between">
-            <span class="text-2xl sm:text-3xl font-black text-amber-500">7th</span>
-            <span class="text-xs font-bold text-main">~92% Odds</span>
+            <span id="team-rk-ptspct" class="text-2xl sm:text-3xl font-black text-amber-500">7th</span>
+            <span id="team-val-ptspct" class="text-xs font-bold text-main">.659 P%</span>
           </div>
         </div>
         <div class="surface-card rounded-2xl p-4 border-t-2 border-t-sky-500">
           <div class="text-[11px] font-bold uppercase tracking-wider text-sub">NHL Goals Against</div>
           <div class="mt-1 flex items-baseline justify-between">
-            <span class="text-2xl sm:text-3xl font-black text-sky-500">13th</span>
-            <span class="text-xs font-bold text-main">120 GA (2.93/G)</span>
+            <span id="team-rk-ga" class="text-2xl sm:text-3xl font-black text-sky-500">13th</span>
+            <span id="team-val-ga" class="text-xs font-bold text-main">120 GA (2.93/G)</span>
           </div>
         </div>
       </div>
@@ -678,7 +681,7 @@
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-5">
           <div>
             <h2 class="text-lg font-extrabold text-main">6-Season Trajectory (2021–22 through 2026–27)</h2>
-            <p class="text-xs text-sub">Official NHL standings totals through Dec 29, 2026.</p>
+            <p id="seasons-subtitle" class="text-xs text-sub">Official NHL standings totals through Dec 29, 2026.</p>
           </div>
           <div class="flex flex-wrap gap-1.5">
             <button onclick="setSeasonChart('points')" id="sc-btn-points" class="sc-btn px-3 py-1.5 rounded-xl text-xs font-bold btn-devils transition cursor-pointer">
@@ -704,9 +707,9 @@
             <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-500">Insight 01 &bull; View Points</span>
             <span class="text-xs text-dim group-hover:text-[#CE1126] transition">&rarr;</span>
           </div>
-          <h3 class="text-sm font-extrabold text-main">The L5 Skid vs. +34 Reality</h3>
-          <p class="mt-2 text-xs leading-relaxed text-sub">
-            Despite 5 straight regulation losses to close December, New Jersey's <strong class="text-emerald-500">+34</strong> goal differential and <strong class="text-main">3.76 GF/G</strong> (2nd in NHL) still project to a <strong class="text-main">108-point</strong> pace.
+          <h3 id="insight-01-title" class="text-sm font-extrabold text-main">Current Pace vs. Goal Differential</h3>
+          <p id="insight-01-body" class="mt-2 text-xs leading-relaxed text-sub">
+            New Jersey's <strong class="text-emerald-500">+34</strong> goal differential and <strong class="text-main">3.76 GF/G</strong> (2nd in NHL) keep them tracking toward a <strong class="text-main">108-point</strong> pace despite recent swings.
           </p>
         </button>
 
@@ -727,19 +730,8 @@
             <span class="text-xs text-dim group-hover:text-[#CE1126] transition">&rarr;</span>
           </div>
           <h3 class="text-sm font-extrabold text-main">2022–23 Blueprint vs. 2026–27 Surge</h3>
-          <p class="mt-2 text-xs leading-relaxed text-sub">
-            This year's <strong class="text-main">3.76 GF/G</strong> outpaces even the franchise-record 112-point 2022–23 team (3.55 GF/G), though tightening defense below <strong class="text-emerald-500">2.75 GA/G</strong> is the key to catching Carolina.
-          </p>
-        </button>
-
-        <button onclick="setSeasonChart('goals')" class="text-left surface-card hover:border-[#CE1126] rounded-2xl p-5 transition-all cursor-pointer group">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-500">Insight 03 &bull; View GF/GA</span>
-            <span class="text-xs text-dim group-hover:text-[#CE1126] transition">&rarr;</span>
-          </div>
-          <h3 class="text-sm font-extrabold text-main">2022–23 Blueprint vs. 2026–27 Surge</h3>
-          <p class="mt-2 text-xs leading-relaxed text-sub">
-            This year's <strong class="text-main">3.80 GF/G</strong> outpaces even the franchise-record 112-point 2022–23 team (3.55 GF/G), though tightening defense below <strong class="text-emerald-500">2.75 GA/G</strong> is the key to catching Carolina.
+          <p id="insight-03-body" class="mt-2 text-xs leading-relaxed text-sub">
+            This year's <strong class="text-main">3.76 GF/G</strong> outpaces even the franchise-record 112-point 2022–23 team (3.55 GF/G), while tightening defense below <strong class="text-emerald-500">2.75 GA/G</strong> is the key to winning the Metro.
           </p>
         </button>
       </div>
@@ -748,7 +740,7 @@
       <div class="surface-card rounded-2xl overflow-hidden">
         <div class="px-5 py-4 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
           <h3 class="text-base font-extrabold text-main">6-Season Summary Table</h3>
-          <span class="text-xs text-sub">Click any column header to sort &bull; *2026–27 thru Dec 29 (41 GP)</span>
+          <span id="seasons-table-note" class="text-xs text-sub">Click any column header to sort &bull; *2026–27 thru Dec 29 (41 GP)</span>
         </div>
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse text-xs sm:text-sm tabular-nums">
@@ -773,83 +765,19 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TAB 3: 2026-27 ROSTER LEADERS & GOALIE TRACKER                        -->
+    <!-- TAB 4: 2026-27 ROSTER LEADERS & GOALIE TRACKER                        -->
     <!-- ===================================================================== -->
     <section id="tab-roster" class="tab-panel hidden space-y-6">
 
-      <!-- Goalie Tandem Spotlight Card -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 tabular-nums">
-        <!-- #37 Connor Hellebuyck -->
-        <div class="surface-card rounded-2xl p-5 border-l-4 border-l-[#CE1126]">
-          <div class="flex items-start justify-between gap-2">
-            <div>
-              <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#CE1126]">Starter &bull; #37</span>
-              <h3 class="text-lg font-black text-main mt-0.5">Connor Hellebuyck</h3>
-            </div>
-            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30">16-6-0</span>
-          </div>
-          <div class="grid grid-cols-4 gap-2 mt-4">
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">GP</div>
-              <div class="text-base font-black text-main mt-0.5">23</div>
-            </div>
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">GAA</div>
-              <div class="text-base font-black text-emerald-500 mt-0.5">2.57</div>
-            </div>
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">SV%</div>
-              <div class="text-base font-black text-main mt-0.5">.901</div>
-            </div>
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">SO</div>
-              <div class="text-base font-black text-main mt-0.5">1</div>
-            </div>
-          </div>
-          <p class="mt-3 text-xs text-sub">
-            Acquired from WPG; opened the season on a scorching <strong class="text-main">16-1-0</strong> tear before a 4-game December slump.
-          </p>
-        </div>
-
-        <!-- #34 Jake Allen -->
-        <div class="surface-card rounded-2xl p-5 border-l-4 border-l-slate-500">
-          <div class="flex items-start justify-between gap-2">
-            <div>
-              <span class="text-[11px] font-extrabold uppercase tracking-wider text-sub">Backup &bull; #34</span>
-              <h3 class="text-lg font-black text-main mt-0.5">Jake Allen</h3>
-            </div>
-            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold surface-elevated text-main">9-6-0</span>
-          </div>
-          <div class="grid grid-cols-4 gap-2 mt-4">
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">GP</div>
-              <div class="text-base font-black text-main mt-0.5">15</div>
-            </div>
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">GAA</div>
-              <div class="text-base font-black text-amber-500 mt-0.5">3.30</div>
-            </div>
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">SV%</div>
-              <div class="text-base font-black text-main mt-0.5">.874</div>
-            </div>
-            <div class="surface-elevated rounded-xl p-2.5 text-center">
-              <div class="text-[10px] font-bold uppercase text-sub">SO</div>
-              <div class="text-base font-black text-main mt-0.5">0</div>
-            </div>
-          </div>
-          <p class="mt-3 text-xs text-sub">
-            Veteran tandem support. <strong class="text-main">Nico Daws</strong> also contributed <strong class="text-main">2-2-0</strong> in early-season fill-in starts to complete the 27-14-0 team record.
-          </p>
-        </div>
-      </div>
+      <!-- Goalie Tandem Spotlight Grid (Dynamically Rendered) -->
+      <div id="goalie-tandem-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 tabular-nums"></div>
 
       <!-- Horizontal Stacked Scoring Chart (Top 10 Filtered Skaters) -->
       <div class="surface-card rounded-2xl p-5 sm:p-6">
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
           <div>
             <h2 class="text-base sm:text-lg font-extrabold text-main">2026–27 Top 10 Skaters — Goals &amp; Assists</h2>
-            <p class="text-xs text-sub">Verified through Game #41 (Dec 29 @ UTA)</p>
+            <p id="roster-subtitle" class="text-xs text-sub">Verified through Game #41 (Dec 29 @ UTA)</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <!-- Position Filter Pills -->
@@ -876,7 +804,7 @@
       <!-- Sortable Full Skater Table with Inline Devils-Red Data Bars -->
       <div class="surface-card rounded-2xl overflow-hidden">
         <div class="px-5 py-4 border-b border-hairline flex items-center justify-between">
-          <h3 class="text-base font-extrabold text-main">2026–27 Skater Statistics (16 Active Leaders)</h3>
+          <h3 id="roster-table-title" class="text-base font-extrabold text-main">2026–27 Skater Statistics (16 Active Leaders)</h3>
           <span class="text-xs text-sub">Click headers to sort</span>
         </div>
         <div class="overflow-x-auto">
@@ -900,7 +828,7 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- TAB 4: METHODOLOGY, UX NOTES & DATA SOURCES                           -->
+    <!-- TAB 5: METHODOLOGY, UX NOTES & DATA SOURCES                           -->
     <!-- ===================================================================== -->
     <section id="tab-methodology" class="tab-panel hidden space-y-6">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -917,7 +845,7 @@
             P(Win) = GF<sup>2.05</sup> / (GF<sup>2.05</sup> + GA<sup>2.05</sup>)
           </div>
           <p class="text-xs leading-relaxed text-sub">
-            Across 1,000 to 10,000 simulated seasons, each of New Jersey's 41 remaining games models a <strong class="text-main">22% OT/SO frequency</strong>: regulation games (~78%) award 2 or 0 points, while OT/SO games (~22%) award 2 or 1 point, summed with NJD's current 54 points.
+            Across 1,000 to 10,000 simulated seasons, each remaining game models a <strong class="text-main">22% OT/SO frequency</strong>: regulation games (~78%) award 2 or 0 points, while OT/SO games (~22%) award 2 or 1 point, summed with New Jersey's live standings points.
           </p>
         </div>
 
@@ -930,8 +858,8 @@
           <ul class="text-xs leading-relaxed text-sub space-y-2 list-disc pl-4">
             <li><strong class="text-main">MoneyPuck-Inspired:</strong> Horizontal stacked outcome-tier bar separates Home Ice (104+), Playoff Berth, and Miss probabilities at a glance.</li>
             <li><strong class="text-main">ClinchSports-Inspired:</strong> Plain-English "Points Needed" clinch path and an interactive W-L-OTL Quick Record Tester for immediate scenario math.</li>
-            <li><strong class="text-main">NHL.com Broadcast Bar:</strong> Top ticker surfaces live record, home/road splits, goal differential, and current streak without cluttering charts.</li>
-            <li><strong class="text-main">WCAG-Balanced Branding:</strong> Devils Red (#CE1126) is reserved for brand highlights while Emerald/Amber handle semantic status, with a Home Dark / Away Light jersey toggle.</li>
+            <li><strong class="text-main">NHL.com Broadcast Bar:</strong> Top ticker surfaces live record, goal differential, next opponent, and streak without cluttering charts.</li>
+            <li><strong class="text-main">Automated ETL Pipeline:</strong> GitHub Actions executes a Python fetcher daily against the public NHL Web API to refresh <code>data.json</code> automatically.</li>
           </ul>
         </div>
 
@@ -940,15 +868,15 @@
           <span class="inline-block px-2.5 py-1 rounded-lg text-[11px] font-extrabold uppercase tracking-wider bg-amber-500/15 text-amber-500 border border-amber-500/30">
             03 &bull; Data Integrity
           </span>
-          <h2 class="text-lg font-extrabold text-main">Verified Data &amp; Tech Stack</h2>
-          <p class="text-xs leading-relaxed text-sub">
-            All 2026–27 team standings, NHL league rankings, skater stats, and goalie records are verified through <strong class="text-main">Game #41 (Dec 29, 2026 @ Utah Mammoth, L 2–5)</strong> using Hockey-Reference, NHL.com, and Puckwired (updated Dec 30, 2026).
+          <h2 class="text-lg font-extrabold text-main">Live Pipeline &amp; Fallback Snapshot</h2>
+          <p id="method-data-note" class="text-xs leading-relaxed text-sub">
+            On load, the dashboard fetches <code>./data.json</code> (auto-refreshed daily by GitHub Actions from <strong>api-web.nhle.com</strong>). If opened offline, it seamlessly falls back to the verified Dec 29, 2026 Game #41 snapshot.
           </p>
           <p class="text-xs leading-relaxed text-sub">
-            Multi-season totals (2021–22 through 2026–27) reflect official NHL standings figures for consistent year-over-year comparison.
+            Multi-season totals (2021–22 through 2025–26) reflect final official NHL standings, paired with live 2026–27 pacing.
           </p>
           <div class="pt-2 border-t border-hairline text-xs text-sub">
-            <strong class="text-main">Stack:</strong> Zero-backend static HTML5, Tailwind CSS, Chart.js 4.x, Vanilla ES6 JavaScript — engineered for instant GitHub Pages deployment.
+            <strong class="text-main">Stack:</strong> HTML5, Tailwind CSS, Chart.js 4.x, Vanilla ES6 JS, Python 3 ETL, GitHub Actions CI/CD, GitHub Pages.
           </div>
         </div>
       </div>
@@ -957,18 +885,44 @@
     <!-- Footer -->
     <footer class="pt-6 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-dim">
       <span>NJ Devils Analytics &amp; Playoff Odds Explorer &bull; Interactive Data Analytics Portfolio Project</span>
-      <span>Data Snapshot: Dec 30, 2026 (Thru 41 GP)</span>
+      <span id="footer-snapshot">Data Snapshot: Dec 30, 2026 (Thru 41 GP)</span>
     </footer>
   </main>
 
   <!-- ======================================================================= -->
-  <!-- APPLICATION LOGIC & VERIFIED DATASETS                                   -->
+  <!-- APPLICATION LOGIC, FALLBACK SNAPSHOT & LIVE JSON HYDRATION              -->
   <!-- ======================================================================= -->
   <script>
     // -------------------------------------------------------------------------
-    // 1. VERIFIED DATASETS (THRU DEC 29, 2026 - 41 GP)
+    // 1. DEFAULT VERIFIED FALLBACK STATE (OVERRIDDEN AUTOMATICALLY BY data.json)
     // -------------------------------------------------------------------------
-    const METRO_STANDINGS = [
+    let TEAM_STATE = {
+      seasonLabel: '2026–27',
+      snapshotDate: 'Dec 30, 2026',
+      lastGame: 'Thru Dec 29 @ UTA (L 2–5)',
+      nextGame: 'Fri, Jan 1 vs. ANA',
+      gp: 41,
+      remGp: 41,
+      w: 27,
+      l: 14,
+      otl: 0,
+      pts: 54,
+      ptsPct: 0.659,
+      pacePts: 108,
+      gf: 154,
+      ga: 120,
+      gfg: 3.76,
+      gag: 2.93,
+      diff: 34,
+      divRankOrdinal: '2nd',
+      streak: 'L5',
+      gfRankOrdinal: '2nd',
+      gaRankOrdinal: '13th',
+      diffRankOrdinal: '4th',
+      ptsPctRankOrdinal: '7th'
+    };
+
+    let METRO_STANDINGS = [
       { rk: 1, abbr: 'CAR', name: 'Carolina Hurricanes', gp: 39, w: 30, l: 6, otl: 3, pts: 63, diff: 76 },
       { rk: 2, abbr: 'NJD', name: 'New Jersey Devils', gp: 41, w: 27, l: 14, otl: 0, pts: 54, diff: 34, isNJD: true },
       { rk: 3, abbr: 'NYI', name: 'New York Islanders', gp: 39, w: 19, l: 13, otl: 7, pts: 45, diff: 2 },
@@ -979,7 +933,18 @@
       { rk: 8, abbr: 'PIT', name: 'Pittsburgh Penguins', gp: 38, w: 15, l: 20, otl: 3, pts: 33, diff: -18 }
     ];
 
-    const NHL_STAR_CARDS = [
+    let GOALIES_DATA = [
+      {
+        num: '37', name: 'Connor Hellebuyck', gp: 23, w: 16, l: 6, otl: 0, gaa: 2.57, svPct: 0.901, so: 1,
+        note: 'Acquired from WPG; opened the season on a scorching <strong class="text-main">16-1-0</strong> tear before a December stretch.'
+      },
+      {
+        num: '34', name: 'Jake Allen', gp: 15, w: 9, l: 6, otl: 0, gaa: 3.30, svPct: 0.874, so: 0,
+        note: 'Veteran tandem support alongside <strong class="text-main">Nico Daws</strong> (2-2-0) to anchor the Devils crease.'
+      }
+    ];
+
+    let NHL_STAR_CARDS = [
       {
         num: '86', name: 'Jack Hughes', role: 'C · Franchise Center', cat: 'F',
         statLine: '41 GP | 18 G, 34 A, 52 PTS (+17)',
@@ -987,8 +952,7 @@
           { label: 'T-6th NHL Points', gold: true },
           { label: 'T-2nd NHL GWG (6)', gold: true },
           { label: '6th NHL Shots (144)', gold: false },
-          { label: 'T-10th NHL Assists (34)', gold: false },
-          { label: 'T-6th NHL EV Goals (16)', gold: false }
+          { label: 'T-10th NHL Assists (34)', gold: false }
         ],
         benchmark: 'NHL #1 Points: C. McDavid (87) · #1 GWG: C. Gauthier (8)'
       },
@@ -1031,7 +995,7 @@
           { label: 'Top-15 NHL GAA (2.57)', gold: true },
           { label: 'Top-20 NHL SV% (.901)', gold: false }
         ],
-        benchmark: 'NHL #1 Wins: Kochetkov / Wallstedt (20) · League Avg: 2.95 GAA / .892 SV%'
+        benchmark: 'NHL #1 Wins: Kochetkov / Wallstedt (20) · League Avg: 2.95 GAA'
       },
       {
         num: '28', name: 'Timo Meier', role: 'RW · Power Forward', cat: 'F',
@@ -1040,11 +1004,11 @@
           { label: '11th NHL Shots on Goal (129)', gold: true },
           { label: 'T-2nd on NJD in Goals (16)', gold: false }
         ],
-        benchmark: 'High-volume shooting threat driving NJD\'s #2 NHL offense'
+        benchmark: "High-volume shooting threat driving NJD's #2 NHL offense"
       }
     ];
 
-    const NHL_BENCHMARKS = {
+    let NHL_BENCHMARKS = {
       points: {
         title: 'Devils vs. NHL Leader Benchmark — NHL Points Race',
         sub: 'Jack Hughes sits T-6th across the entire NHL with 52 points in 41 games.',
@@ -1073,7 +1037,7 @@
       },
       gwg: {
         title: 'Devils vs. NHL Leader Benchmark — Game-Winning Goals',
-        sub: 'Jack Hughes (T-2nd, 6 GWG) and Nico Hischier (T-9th, 4 GWG) both rank inside the NHL\'s top 10.',
+        sub: "Jack Hughes (T-2nd, 6 GWG) and Nico Hischier (T-9th, 4 GWG) both rank inside the NHL's top 10.",
         unit: 'GWG',
         items: [
           { label: 'Cutter Gauthier (ANA)', val: 8, njd: false },
@@ -1100,7 +1064,7 @@
       }
     };
 
-    const SEASONS_DATA = [
+    let SEASONS_DATA = [
       { season: '2021-22', gp: 82, w: 27, l: 46, otl: 9, pts: 63, pacePts: 63, ptsPct: 0.384, gf: 248, gfg: 3.02, ga: 307, gag: 3.74, diff: -59, finish: '7th Metro', playoffs: 'Missed', made: false },
       { season: '2022-23', gp: 82, w: 52, l: 22, otl: 8, pts: 112, pacePts: 112, ptsPct: 0.683, gf: 291, gfg: 3.55, ga: 226, gag: 2.76, diff: 65, finish: '2nd Metro', playoffs: 'Lost Rd 2 (CAR, 1-4)', made: true },
       { season: '2023-24', gp: 82, w: 38, l: 39, otl: 5, pts: 81, pacePts: 81, ptsPct: 0.494, gf: 264, gfg: 3.22, ga: 283, gag: 3.45, diff: -19, finish: '7th Metro', playoffs: 'Missed', made: false },
@@ -1109,7 +1073,7 @@
       { season: '2026-27*', gp: 41, w: 27, l: 14, otl: 0, pts: 54, pacePts: 108, ptsPct: 0.659, gf: 154, gfg: 3.76, ga: 120, gag: 2.93, diff: 34, finish: '2nd Metro*', playoffs: 'In Progress', made: true, isCurrent: true }
     ];
 
-    const SKATERS_DATA = [
+    let SKATERS_DATA = [
       { name: 'Jack Hughes', pos: 'C', group: 'F', gp: 41, g: 18, a: 34, pts: 52, pm: 17 },
       { name: 'Arseny Gritsyuk', pos: 'RW', group: 'F', gp: 41, g: 16, a: 22, pts: 38, pm: 19 },
       { name: 'Nico Hischier (C)', pos: 'C', group: 'F', gp: 41, g: 20, a: 16, pts: 36, pm: 13 },
@@ -1126,7 +1090,7 @@
       { name: 'Brett Pesce', pos: 'D', group: 'D', gp: 28, g: 1, a: 10, pts: 11, pm: 19 },
       { name: 'Cody Glass', pos: 'C', group: 'F', gp: 34, g: 3, a: 6, pts: 9, pm: 4 },
       { name: 'Declan Chisholm', pos: 'D', group: 'D', gp: 38, g: 4, a: 4, pts: 8, pm: 5 }
-    ].map(s => ({ ...s, pgp: +(s.pts / s.gp).toFixed(2) }));
+    ].map(s => ({ ...s, pgp: +(s.pts / Math.max(s.gp, 1)).toFixed(2) }));
 
     // -------------------------------------------------------------------------
     // 2. APPLICATION STATE & CHART INSTANCES
@@ -1162,7 +1126,6 @@
         const { ctx, chartArea: { top, bottom }, scales: { x } } = chart;
         const labels = chart.data.labels.map(Number);
         const cutoff = pluginOptions.cutoffValue;
-        // Find fractional x index for exact cutoff value
         const minVal = labels[0];
         const step = labels[1] - labels[0];
         const idx = (cutoff - minVal) / step;
@@ -1178,7 +1141,6 @@
         ctx.lineTo(xPos, bottom);
         ctx.stroke();
 
-        // Label Pill
         ctx.setLineDash([]);
         ctx.fillStyle = '#F59E0B';
         ctx.font = '700 10px Inter, sans-serif';
@@ -1187,6 +1149,163 @@
         ctx.restore();
       }
     };
+
+    // -------------------------------------------------------------------------
+    // 2B. LIVE DATA.JSON HYDRATION (POWERED BY GITHUB ACTIONS)
+    // -------------------------------------------------------------------------
+    async function loadLiveData() {
+      try {
+        const resp = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!resp.ok) return false;
+        const live = await resp.json();
+        if (!live || !live.njd || !live.meta) return false;
+
+        // Hydrate Team State
+        TEAM_STATE = {
+          ...TEAM_STATE,
+          seasonLabel: live.meta.seasonLabel || TEAM_STATE.seasonLabel,
+          snapshotDate: live.meta.snapshotDate || TEAM_STATE.snapshotDate,
+          lastGame: live.meta.lastGame || TEAM_STATE.lastGame,
+          nextGame: live.meta.nextGame || TEAM_STATE.nextGame,
+          ...live.njd
+        };
+
+        if (Array.isArray(live.metroStandings) && live.metroStandings.length) {
+          METRO_STANDINGS = live.metroStandings;
+        }
+        if (Array.isArray(live.skaters) && live.skaters.length) {
+          SKATERS_DATA = live.skaters.map(s => ({
+            ...s,
+            pgp: s.pgp != null ? s.pgp : +(s.pts / Math.max(s.gp, 1)).toFixed(2)
+          }));
+        }
+        if (Array.isArray(live.goalies) && live.goalies.length) {
+          GOALIES_DATA = live.goalies;
+        }
+        if (Array.isArray(live.nhlStarCards) && live.nhlStarCards.length) {
+          NHL_STAR_CARDS = live.nhlStarCards;
+        }
+        if (live.nhlBenchmarks && live.nhlBenchmarks.points) {
+          NHL_BENCHMARKS = live.nhlBenchmarks;
+        }
+
+        // Update Current Season row in SEASONS_DATA
+        const curIdx = SEASONS_DATA.findIndex(s => s.isCurrent);
+        if (curIdx !== -1) {
+          SEASONS_DATA[curIdx] = {
+            season: live.meta.seasonTableKey || '2026-27*',
+            gp: TEAM_STATE.gp,
+            w: TEAM_STATE.w,
+            l: TEAM_STATE.l,
+            otl: TEAM_STATE.otl,
+            pts: TEAM_STATE.pts,
+            pacePts: TEAM_STATE.pacePts,
+            ptsPct: TEAM_STATE.ptsPct,
+            gf: TEAM_STATE.gf,
+            gfg: TEAM_STATE.gfg,
+            ga: TEAM_STATE.ga,
+            gag: TEAM_STATE.gag,
+            diff: TEAM_STATE.diff,
+            finish: `${TEAM_STATE.divRankOrdinal} Metro*`,
+            playoffs: TEAM_STATE.remGp === 0 ? 'Regular Season Final' : 'In Progress',
+            made: TEAM_STATE.pts >= 95 || TEAM_STATE.pacePts >= 95,
+            isCurrent: true
+          };
+        }
+
+        // Reveal Live Auto-Synced Badge
+        const badge = document.getElementById('live-feed-badge');
+        if (badge) badge.classList.remove('hidden');
+
+        return true;
+      } catch (err) {
+        // Offline or data.json not generated yet — silently use verified fallback snapshot
+        return false;
+      }
+    }
+
+    function applyTeamStateToDOM() {
+      const T = TEAM_STATE;
+      const diffSign = T.diff >= 0 ? `+${T.diff}` : `${T.diff}`;
+      const diffColor = T.diff >= 0 ? 'text-emerald-400' : 'text-[#CE1126]';
+      const pctStr = T.ptsPct.toFixed(3).replace(/^0/, '');
+
+      // Broadcast Ticker Bar
+      document.getElementById('ticker-season-lbl').textContent = `NJD ${T.seasonLabel}`;
+      document.getElementById('ticker-record').innerHTML =
+        `<strong class="text-white">${T.w}-${T.l}-${T.otl}</strong> &bull; <strong class="text-white">${T.pts} PTS</strong> (${T.divRankOrdinal} Metro)`;
+      document.getElementById('ticker-gp').innerHTML =
+        `${T.gp} GP / <strong class="text-white">${T.remGp} Left</strong>`;
+      document.getElementById('ticker-goals').innerHTML =
+        `${T.gf} GF (${T.gfRankOrdinal} NHL) / ${T.ga} GA (<strong class="${diffColor}">${diffSign}</strong>)`;
+      document.getElementById('ticker-next').innerHTML =
+        `Next: <strong class="text-white">${T.nextGame}</strong>`;
+
+      const streakEl = document.getElementById('ticker-streak');
+      streakEl.textContent = `Streak: ${T.streak}`;
+      streakEl.className = T.streak.startsWith('W')
+        ? 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/35'
+        : 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/35';
+
+      document.getElementById('ticker-last-game').textContent = T.lastGame;
+
+      // Header, Subtitles, Footer
+      document.getElementById('header-subtitle').innerHTML =
+        `Interactive Monte Carlo Playoff Simulator &amp; Multi-Season Dashboard &bull; Updated: ${T.snapshotDate}`;
+      document.getElementById('metro-subtitle').innerHTML =
+        `Official standings as of ${T.snapshotDate} &bull; Top 3 teams clinch automatic Metro berths`;
+      document.getElementById('nhl-ranks-subtitle').innerHTML =
+        `Updated ${T.snapshotDate} &middot; ${T.gp} GP &bull; Comparing Devils leaders against the NHL's best.`;
+      document.getElementById('seasons-subtitle').textContent =
+        `Official NHL standings totals updated ${T.snapshotDate}.`;
+      document.getElementById('seasons-table-note').innerHTML =
+        `Click any column header to sort &bull; *${T.seasonLabel} thru ${T.gp} GP`;
+      document.getElementById('roster-subtitle').textContent =
+        `${T.lastGame} (${T.gp} GP)`;
+      document.getElementById('roster-table-title').textContent =
+        `${T.seasonLabel} Skater Statistics (${SKATERS_DATA.length} Active Leaders)`;
+      document.getElementById('footer-snapshot').textContent =
+        `Data Snapshot: ${T.snapshotDate} (Thru ${T.gp} GP)`;
+
+      // KPI 4 & Slider Actual Labels
+      document.getElementById('kpi-actual-pace').textContent = T.pacePts;
+      document.getElementById('kpi-actual-summary').innerHTML =
+        `${T.pts} pts in ${T.gp} GP (<strong class="text-main">${pctStr} P%</strong>)`;
+      document.getElementById('kpi-rem-gp-lbl').textContent = `pts in ${T.remGp} GP`;
+
+      document.getElementById('slider-gf').value = Math.min(4.5, Math.max(2.0, T.gfg)).toFixed(2);
+      document.getElementById('slider-ga').value = Math.min(4.2, Math.max(2.0, T.gag)).toFixed(2);
+      document.getElementById('slider-gf-actual-lbl').textContent = `${T.gfg.toFixed(2)} (Actual)`;
+      document.getElementById('slider-ga-actual-lbl').textContent = `${T.gag.toFixed(2)} (Actual)`;
+
+      // Quick Record Tester Bounds
+      const winsEl = document.getElementById('rec-wins');
+      const otlEl = document.getElementById('rec-otl');
+      winsEl.max = T.remGp;
+      const defaultW = Math.min(T.remGp, Math.round(T.remGp * 0.58));
+      winsEl.value = defaultW;
+      otlEl.max = Math.max(0, T.remGp - defaultW);
+      otlEl.value = Math.min(parseInt(otlEl.max, 10), Math.round(T.remGp * 0.1));
+      document.getElementById('rec-intro-text').innerHTML =
+        `Test any exact W-L-OTL finish across New Jersey's final <strong class="text-main">${T.remGp} games</strong> starting from ${T.pts} points.`;
+      document.getElementById('rec-rem-gp-title').textContent = `Remaining Record (${T.remGp} GP):`;
+
+      // Tab 2 Team Rank Strip
+      document.getElementById('team-rk-gf').textContent = T.gfRankOrdinal;
+      document.getElementById('team-val-gf').textContent = `${T.gf} GF (${T.gfg.toFixed(2)}/G)`;
+      document.getElementById('team-rk-diff').textContent = T.diffRankOrdinal;
+      document.getElementById('team-val-diff').textContent = `${diffSign} Diff`;
+      document.getElementById('team-rk-ptspct').textContent = T.ptsPctRankOrdinal;
+      document.getElementById('team-val-ptspct').textContent = `${pctStr} P%`;
+      document.getElementById('team-rk-ga').textContent = T.gaRankOrdinal;
+      document.getElementById('team-val-ga').textContent = `${T.ga} GA (${T.gag.toFixed(2)}/G)`;
+
+      // Tab 3 Insight Cards
+      document.getElementById('insight-01-body').innerHTML =
+        `New Jersey's <strong class="text-emerald-500">${diffSign}</strong> goal differential and <strong class="text-main">${T.gfg.toFixed(2)} GF/G</strong> (${T.gfRankOrdinal} in NHL) keep them tracking toward a <strong class="text-main">${T.pacePts}-point</strong> pace through ${T.gp} games.`;
+      document.getElementById('insight-03-body').innerHTML =
+        `This year's <strong class="text-main">${T.gfg.toFixed(2)} GF/G</strong> compares strongly to the franchise-record 112-point 2022–23 team (3.55 GF/G), while keeping defense near <strong class="text-emerald-500">2.75 GA/G</strong> is the key to winning the Metro.`;
+    }
 
     // -------------------------------------------------------------------------
     // 3. THEME TOGGLE (HOME DARK / AWAY LIGHT)
@@ -1207,7 +1326,6 @@
         dot.className = 'w-3 h-3 rounded-full bg-white border-2 border-[#CE1126]';
       }
 
-      // Re-theme all active charts smoothly
       if (lastSimData) renderSimHistogram(lastSimData);
       if (currentTab === 'nhl-ranks') renderNhlBenchmarkChart();
       if (currentTab === 'seasons') renderSeasonsChart(currentSeasonChart);
@@ -1237,7 +1355,10 @@
         renderNhlBenchmarkChart();
       }
       if (tab === 'seasons') renderSeasonsChart(currentSeasonChart);
-      if (tab === 'roster') renderRosterView();
+      if (tab === 'roster') {
+        renderGoalieTandem();
+        renderRosterView();
+      }
     }
 
     // -------------------------------------------------------------------------
@@ -1251,14 +1372,14 @@
       const panelRec = document.getElementById('panel-mode-record');
 
       if (mode === 'mc') {
-        btnMc.className = 'py-2 px-2.5 rounded-lg text-xs font-bold btn-devils transition-all';
-        btnRec.className = 'py-2 px-2.5 rounded-lg text-xs font-semibold text-sub hover:text-main transition-all';
+        btnMc.className = 'py-2 px-2.5 rounded-lg text-xs font-bold btn-devils transition-all cursor-pointer';
+        btnRec.className = 'py-2 px-2.5 rounded-lg text-xs font-semibold text-sub hover:text-main transition-all cursor-pointer';
         panelMc.classList.remove('hidden');
         panelRec.classList.add('hidden');
         runMonteCarlo();
       } else {
-        btnRec.className = 'py-2 px-2.5 rounded-lg text-xs font-bold btn-devils transition-all';
-        btnMc.className = 'py-2 px-2.5 rounded-lg text-xs font-semibold text-sub hover:text-main transition-all';
+        btnRec.className = 'py-2 px-2.5 rounded-lg text-xs font-bold btn-devils transition-all cursor-pointer';
+        btnMc.className = 'py-2 px-2.5 rounded-lg text-xs font-semibold text-sub hover:text-main transition-all cursor-pointer';
         panelRec.classList.remove('hidden');
         panelMc.classList.add('hidden');
         updateQuickRecordTester();
@@ -1270,11 +1391,9 @@
       [1000, 5000, 10000].forEach(r => {
         const btn = document.getElementById(`runs-${r}`);
         if (!btn) return;
-        if (r === runs) {
-          btn.className = 'runs-btn px-2.5 py-1 text-[11px] font-bold rounded-lg btn-devils cursor-pointer';
-        } else {
-          btn.className = 'runs-btn px-2.5 py-1 text-[11px] font-semibold rounded-lg text-sub hover:text-main cursor-pointer';
-        }
+        btn.className = r === runs
+          ? 'runs-btn px-2.5 py-1 text-[11px] font-bold rounded-lg btn-devils cursor-pointer'
+          : 'runs-btn px-2.5 py-1 text-[11px] font-semibold rounded-lg text-sub hover:text-main cursor-pointer';
       });
       runMonteCarlo();
     }
@@ -1287,8 +1406,8 @@
     }
 
     function resetToActual() {
-      document.getElementById('slider-gf').value = '3.76';
-      document.getElementById('slider-ga').value = '2.93';
+      document.getElementById('slider-gf').value = Math.min(4.5, Math.max(2.0, TEAM_STATE.gfg)).toFixed(2);
+      document.getElementById('slider-ga').value = Math.min(4.2, Math.max(2.0, TEAM_STATE.gag)).toFixed(2);
       document.getElementById('slider-cutoff').value = '95';
       updateSliderReadouts();
       runMonteCarlo();
@@ -1308,16 +1427,26 @@
       document.getElementById('rec-cutoff-lbl').textContent = cutoff;
 
       // Update Clinch Path KPI (ClinchSports-style)
-      const ptsNeeded = Math.max(0, cutoff - 54);
-      const reqPct = ptsNeeded / 82; // out of 82 remaining possible points
-      const approxW = Math.floor(ptsNeeded / 2);
-      const approxOTL = ptsNeeded % 2;
-      const approxL = Math.max(0, 41 - approxW - approxOTL);
+      const ptsNeeded = Math.max(0, cutoff - TEAM_STATE.pts);
+      const remGp = TEAM_STATE.remGp;
+      const reqPct = remGp > 0 ? ptsNeeded / (remGp * 2) : 0;
+      const approxW = Math.min(remGp, Math.floor(ptsNeeded / 2));
+      const approxOTL = Math.min(Math.max(0, remGp - approxW), ptsNeeded - approxW * 2);
+      const approxL = Math.max(0, remGp - approxW - approxOTL);
 
       document.getElementById('kpi-cutoff-pill').textContent = `${cutoff} Pts`;
       document.getElementById('kpi-pts-needed').textContent = ptsNeeded;
-      document.getElementById('kpi-clinch-record').innerHTML =
-        `Needs <strong class="text-main">.${Math.round(reqPct * 1000).toString().padStart(3, '0')} P%</strong> (~${approxW}-${approxL}-${approxOTL})`;
+
+      if (ptsNeeded === 0) {
+        document.getElementById('kpi-clinch-record').innerHTML =
+          `<strong class="text-emerald-500">Cutoff Reached!</strong> (${TEAM_STATE.pts} pts)`;
+      } else if (remGp === 0 || reqPct > 1) {
+        document.getElementById('kpi-clinch-record').innerHTML =
+          `<strong class="text-[#CE1126]">Mathematically Out</strong> of ${cutoff}-pt mark`;
+      } else {
+        document.getElementById('kpi-clinch-record').innerHTML =
+          `Needs <strong class="text-main">.${Math.round(reqPct * 1000).toString().padStart(3, '0')} P%</strong> (~${approxW}-${approxL}-${approxOTL})`;
+      }
     }
 
     function runMonteCarlo() {
@@ -1325,31 +1454,27 @@
       const ga = parseFloat(document.getElementById('slider-ga').value);
       const cutoff = parseInt(document.getElementById('slider-cutoff').value, 10);
 
-      const CURRENT_PTS = 54;
-      const REMAINING_GP = 41;
+      const CURRENT_PTS = TEAM_STATE.pts;
+      const REMAINING_GP = TEAM_STATE.remGp;
       const OT_RATE = 0.22;
 
-      // NHL Pythagorean Expectation (exponent = 2.05)
       const gfPow = Math.pow(gf, 2.05);
       const gaPow = Math.pow(ga, 2.05);
       const winProb = gfPow / (gfPow + gaPow);
 
       const results = new Int16Array(simRuns);
       let sumPts = 0;
-      let countHome = 0;   // 104+
-      let countBerth = 0;  // cutoff to 103
-      let countMiss = 0;   // < cutoff
+      let countHome = 0;
+      let countBerth = 0;
+      let countMiss = 0;
 
       for (let i = 0; i < simRuns; i++) {
         let pts = CURRENT_PTS;
         for (let g = 0; g < REMAINING_GP; g++) {
           const isOT = Math.random() < OT_RATE;
           const won = Math.random() < winProb;
-          if (won) {
-            pts += 2;
-          } else if (isOT) {
-            pts += 1;
-          }
+          if (won) pts += 2;
+          else if (isOT) pts += 1;
         }
         results[i] = pts;
         sumPts += pts;
@@ -1368,10 +1493,8 @@
       const pctMiss = (countMiss / simRuns) * 100;
       const pctPlayoffs = pctHome + pctBerth;
 
-      // Update Hero KPIs
       updatePlayoffKPIs(pctPlayoffs, meanPts, `${p10}–${p90} pts`, `Pyth W%: ${(winProb * 100).toFixed(1)}%`, `${simRuns.toLocaleString()} runs`);
 
-      // Update MoneyPuck Stacked Outcome Bar
       document.getElementById('tier-home-pct').textContent = `${pctHome.toFixed(1)}%`;
       document.getElementById('tier-berth-pct').textContent = `${pctBerth.toFixed(1)}%`;
       document.getElementById('tier-miss-pct').textContent = `${pctMiss.toFixed(1)}%`;
@@ -1386,7 +1509,6 @@
       bBerth.textContent = pctBerth >= 10 ? `${pctBerth.toFixed(0)}%` : '';
       bMiss.textContent = pctMiss >= 10 ? `${pctMiss.toFixed(0)}%` : '';
 
-      // Build 2-pt Histogram Bins (72 to 128)
       const binMin = 72;
       const binMax = 128;
       const binStep = 2;
@@ -1407,19 +1529,20 @@
     }
 
     function updateQuickRecordTester() {
+      const remGp = TEAM_STATE.remGp;
       const winsEl = document.getElementById('rec-wins');
       const otlEl = document.getElementById('rec-otl');
-      const w = parseInt(winsEl.value, 10);
-      const maxOtl = 41 - w;
+      const w = Math.min(remGp, parseInt(winsEl.value, 10));
+      const maxOtl = Math.max(0, remGp - w);
       otlEl.max = maxOtl;
       let otl = parseInt(otlEl.value, 10);
       if (otl > maxOtl) {
         otl = maxOtl;
         otlEl.value = otl;
       }
-      const regL = 41 - w - otl;
+      const regL = Math.max(0, remGp - w - otl);
       const remPts = w * 2 + otl;
-      const finalPts = 54 + remPts;
+      const finalPts = TEAM_STATE.pts + remPts;
       const finalPct = (finalPts / 164).toFixed(3).replace(/^0/, '');
       const cutoff = parseInt(document.getElementById('slider-cutoff').value, 10);
       const margin = finalPts - cutoff;
@@ -1427,7 +1550,7 @@
       document.getElementById('val-rec-wins').textContent = `${w} W`;
       document.getElementById('val-rec-otl').textContent = `${otl} OTL`;
       document.getElementById('rec-rem-str').textContent = `${w}-${regL}-${otl} (${remPts} pts)`;
-      document.getElementById('rec-final-str').textContent = `${27 + w}-${14 + regL}-${otl}`;
+      document.getElementById('rec-final-str').textContent = `${TEAM_STATE.w + w}-${TEAM_STATE.l + regL}-${TEAM_STATE.otl + otl}`;
       document.getElementById('rec-final-pts').textContent = `${finalPts} pts (${finalPct})`;
 
       const marginEl = document.getElementById('rec-margin');
@@ -1452,7 +1575,13 @@
         impliedOdds = 2;
       }
 
-      updatePlayoffKPIs(impliedOdds, finalPts, `Exact: ${27 + w}-${14 + regL}-${otl}`, `Final P%: ${finalPct}`, 'Record Tester');
+      updatePlayoffKPIs(
+        impliedOdds,
+        finalPts,
+        `Exact: ${TEAM_STATE.w + w}-${TEAM_STATE.l + regL}-${TEAM_STATE.otl + otl}`,
+        `Final P%: ${finalPct}`,
+        'Record Tester'
+      );
     }
 
     function updatePlayoffKPIs(pct, projPts, rangeText, rightTag, modelTag) {
@@ -1467,7 +1596,7 @@
       document.getElementById('kpi-pts-range').innerHTML = `Range: <strong class="text-main">${rangeText}</strong>`;
       document.getElementById('kpi-pyth-tag').textContent = rightTag;
 
-      const delta = projPts - 108;
+      const delta = projPts - TEAM_STATE.pacePts;
       const deltaEl = document.getElementById('kpi-pace-delta');
       deltaEl.textContent = `${delta >= 0 ? '+' : ''}${delta.toFixed(1)} vs pace`;
       deltaEl.className = delta >= 0
@@ -1549,15 +1678,8 @@
             }
           },
           scales: {
-            x: {
-              grid: { display: false },
-              ticks: { color: textColor, font: { size: 10 } }
-            },
-            y: {
-              beginAtZero: true,
-              grid: { color: gridColor },
-              ticks: { color: textColor, font: { size: 10 }, callback: v => `${v}%` }
-            }
+            x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10 } } },
+            y: { beginAtZero: true, grid: { color: gridColor }, ticks: { color: textColor, font: { size: 10 }, callback: v => `${v}%` } }
           }
         },
         plugins: [cutoffLinePlugin]
@@ -1567,8 +1689,8 @@
     function renderMetroStandings() {
       const tbody = document.getElementById('metro-standings-body');
       tbody.innerHTML = METRO_STANDINGS.map(t => {
-        const ptsPct = (t.pts / (t.gp * 2)) * 100;
-        const pctStr = (t.pts / (t.gp * 2)).toFixed(3).replace(/^0/, '');
+        const ptsPct = (t.pts / Math.max(t.gp * 2, 1)) * 100;
+        const pctStr = (t.pts / Math.max(t.gp * 2, 1)).toFixed(3).replace(/^0/, '');
         const diffStr = t.diff > 0 ? `+${t.diff}` : `${t.diff}`;
         const diffClass = t.diff >= 0 ? 'text-emerald-500 font-bold' : 'text-sub';
         const rowHighlight = t.isNJD
@@ -1697,11 +1819,7 @@
           maintainAspectRatio: false,
           plugins: {
             legend: { display: false },
-            tooltip: {
-              callbacks: {
-                label: item => ` ${item.raw} ${cfg.unit}`
-              }
-            }
+            tooltip: { callbacks: { label: item => ` ${item.raw} ${cfg.unit}` } }
           },
           scales: {
             x: { beginAtZero: true, grid: { color: gridColor }, ticks: { color: textColor } },
@@ -1718,11 +1836,9 @@
       currentSeasonChart = view;
       ['points', 'goals', 'diff'].forEach(v => {
         const btn = document.getElementById(`sc-btn-${v}`);
-        if (v === view) {
-          btn.className = 'sc-btn px-3 py-1.5 rounded-xl text-xs font-bold btn-devils transition cursor-pointer';
-        } else {
-          btn.className = 'sc-btn px-3 py-1.5 rounded-xl text-xs font-semibold surface-elevated text-sub hover:text-main transition cursor-pointer';
-        }
+        btn.className = v === view
+          ? 'sc-btn px-3 py-1.5 rounded-xl text-xs font-bold btn-devils transition cursor-pointer'
+          : 'sc-btn px-3 py-1.5 rounded-xl text-xs font-semibold surface-elevated text-sub hover:text-main transition cursor-pointer';
       });
       renderSeasonsChart(view);
     }
@@ -1735,6 +1851,8 @@
       const gridColor = getCSSVar('--chart-grid');
       const textColor = getCSSVar('--chart-text');
       const missColor = getCSSVar('--chart-miss');
+      const currentRow = SEASONS_DATA.find(s => s.isCurrent);
+      const paceExtra = currentRow ? Math.max(0, currentRow.pacePts - currentRow.pts) : 0;
 
       if (view === 'points') {
         seasonsChart = new Chart(ctx, {
@@ -1750,8 +1868,8 @@
                 stack: 'pts'
               },
               {
-                label: '2026–27 Projected Pace (+54)',
-                data: SEASONS_DATA.map(s => s.isCurrent ? 54 : 0),
+                label: `${TEAM_STATE.seasonLabel} Projected Pace (+${paceExtra})`,
+                data: SEASONS_DATA.map(s => s.isCurrent ? paceExtra : 0),
                 backgroundColor: 'rgba(206, 17, 38, 0.35)',
                 borderColor: '#CE1126',
                 borderWidth: 1.5,
@@ -1816,7 +1934,7 @@
               },
               {
                 type: 'line',
-                label: 'Points (Pace for 2026–27)',
+                label: `Points (Pace for ${TEAM_STATE.seasonLabel})`,
                 data: SEASONS_DATA.map(s => s.pacePts),
                 borderColor: '#CE1126',
                 backgroundColor: '#CE1126',
@@ -1878,7 +1996,7 @@
             <td class="py-3 px-4 font-extrabold text-main">${s.season}</td>
             <td class="py-3 px-3 text-center text-sub">${s.gp}</td>
             <td class="py-3 px-3 text-center font-medium text-main">${s.w}-${s.l}-${s.otl}</td>
-            <td class="py-3 px-3 text-center font-black text-main">${s.pts}${s.isCurrent ? ' <span class="text-[11px] font-normal text-sub">(108)</span>' : ''}</td>
+            <td class="py-3 px-3 text-center font-black text-main">${s.pts}${s.isCurrent ? ` <span class="text-[11px] font-normal text-sub">(${s.pacePts})</span>` : ''}</td>
             <td class="py-3 px-3 text-center text-sub">${pctStr}</td>
             <td class="py-3 px-3 text-center text-main">${s.gf} <span class="text-[11px] text-sub">(${s.gfg.toFixed(2)})</span></td>
             <td class="py-3 px-3 text-center text-main">${s.ga} <span class="text-[11px] text-sub">(${s.gag.toFixed(2)})</span></td>
@@ -1891,8 +2009,64 @@
     }
 
     // -------------------------------------------------------------------------
-    // 7. TAB 3: 2026-27 ROSTER LEADERS & GOALIE TRACKER
+    // 7. TAB 4: 2026-27 ROSTER LEADERS & GOALIE TRACKER
     // -------------------------------------------------------------------------
+    function renderGoalieTandem() {
+      const container = document.getElementById('goalie-tandem-grid');
+      if (!container) return;
+      const topTwo = GOALIES_DATA.slice(0, 2);
+      const extras = GOALIES_DATA.slice(2);
+      const extraText = extras.length
+        ? ` Additional crease depth: ${extras.map(g => `<strong class="text-main">${g.name}</strong> (${g.w}-${g.l}-${g.otl})`).join(', ')}.`
+        : '';
+
+      container.innerHTML = topTwo.map((g, idx) => {
+        const isStarter = idx === 0;
+        const borderClass = isStarter ? 'border-l-[#CE1126]' : 'border-l-slate-500';
+        const roleTag = isStarter ? `Starter &bull; #${g.num}` : `Backup &bull; #${g.num}`;
+        const roleColor = isStarter ? 'text-[#CE1126]' : 'text-sub';
+        const recClass = isStarter
+          ? 'bg-emerald-500/15 text-emerald-500 border border-emerald-500/30'
+          : 'surface-elevated text-main';
+        const gaaColor = g.gaa <= 2.75 ? 'text-emerald-500' : g.gaa <= 3.15 ? 'text-main' : 'text-amber-500';
+        const svStr = g.svPct.toFixed(3).replace(/^0/, '');
+        const defaultNote = isStarter
+          ? `Leading New Jersey's crease across <strong class="text-main">${g.gp} appearances</strong> with a ${g.w}-${g.l}-${g.otl} record.`
+          : `Tandem goaltending support across <strong class="text-main">${g.gp} appearances</strong>.${extraText}`;
+
+        return `
+          <div class="surface-card rounded-2xl p-5 border-l-4 ${borderClass}">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider ${roleColor}">${roleTag}</span>
+                <h3 class="text-lg font-black text-main mt-0.5">${g.name}</h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${recClass}">${g.w}-${g.l}-${g.otl}</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2 mt-4">
+              <div class="surface-elevated rounded-xl p-2.5 text-center">
+                <div class="text-[10px] font-bold uppercase text-sub">GP</div>
+                <div class="text-base font-black text-main mt-0.5">${g.gp}</div>
+              </div>
+              <div class="surface-elevated rounded-xl p-2.5 text-center">
+                <div class="text-[10px] font-bold uppercase text-sub">GAA</div>
+                <div class="text-base font-black ${gaaColor} mt-0.5">${g.gaa.toFixed(2)}</div>
+              </div>
+              <div class="surface-elevated rounded-xl p-2.5 text-center">
+                <div class="text-[10px] font-bold uppercase text-sub">SV%</div>
+                <div class="text-base font-black text-main mt-0.5">${svStr}</div>
+              </div>
+              <div class="surface-elevated rounded-xl p-2.5 text-center">
+                <div class="text-[10px] font-bold uppercase text-sub">SO</div>
+                <div class="text-base font-black text-main mt-0.5">${g.so}</div>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-sub">${g.note || defaultNote}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
     function setSkaterFilter(group) {
       skaterFilter = group;
       ['ALL', 'F', 'D'].forEach(g => {
@@ -1928,7 +2102,7 @@
 
     function renderRosterView() {
       const list = getFilteredSkaters();
-      const maxPts = 52;
+      const maxPts = Math.max(1, ...SKATERS_DATA.map(s => s.pts));
 
       ['name', 'pos', 'gp', 'g', 'a', 'pts', 'pgp', 'pm'].forEach(k => {
         const el = document.getElementById(`sort-r-${k}`);
@@ -1996,9 +2170,9 @@
     // -------------------------------------------------------------------------
     // 8. INITIALIZATION
     // -------------------------------------------------------------------------
-    function initApp() {
+    async function initApp() {
       try {
-        // Monte Carlo sliders
+        // Attach slider listeners
         ['slider-gf', 'slider-ga', 'slider-cutoff'].forEach(id => {
           document.getElementById(id).addEventListener('input', () => {
             updateSliderReadouts();
@@ -2007,14 +2181,18 @@
           });
         });
 
-        // Quick Record Tester sliders
         ['rec-wins', 'rec-otl'].forEach(id => {
           document.getElementById(id).addEventListener('input', updateQuickRecordTester);
         });
 
+        // Attempt to hydrate from live GitHub Actions data.json (falls back seamlessly if missing)
+        await loadLiveData();
+
+        applyTeamStateToDOM();
         renderMetroStandings();
         renderNhlStarCards();
         renderSeasonsTable();
+        renderGoalieTandem();
         updateSliderReadouts();
         runMonteCarlo();
       } catch (err) {
