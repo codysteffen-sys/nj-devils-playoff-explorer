@@ -40,6 +40,22 @@ def get_text(val) -> str:
     return str(val) if val is not None else ""
 
 
+def safe_int(val, default: int = 0) -> int:
+    """Safely coerce an API value to int, handling None values."""
+    try:
+        return int(val) if val is not None else default
+    except (ValueError, TypeError):
+        return default
+
+
+def safe_float(val, default: float = 0.0) -> float:
+    """Safely coerce an API value to float, handling None values."""
+    try:
+        return float(val) if val is not None else default
+    except (ValueError, TypeError):
+        return default
+
+
 def ordinal(n: int) -> str:
     """Convert integer to ordinal string (1 -> 1st, 2 -> 2nd, etc.)."""
     if 11 <= (n % 100) <= 13:
@@ -64,6 +80,11 @@ def find_player_rank(leader_list: list, player_id: int):
     Find a player's competition rank (1-based) and whether they are tied
     within an NHL stats-leaders list.
     """
+def find_player_rank(leader_list: list, player_id: int, ascending: bool = False):
+    """
+    Find a player's competition rank (1-based) and whether they are tied
+    within an NHL stats-leaders list.
+    """
     if not leader_list:
         return None, False, None
 
@@ -74,11 +95,6 @@ def find_player_rank(leader_list: list, player_id: int):
             break
     if target_val is None:
         return None, False, None
-
-    # Determine ordering from list (GAA is ascending, most stats are descending)
-    first_val = leader_list[0].get("value", 0)
-    last_val = leader_list[-1].get("value", 0)
-    ascending = first_val < last_val
 
     better_count = 0
     same_count = 0
@@ -304,13 +320,13 @@ def main():
         lname = get_text(s.get("lastName"))
         pos_code = s.get("positionCode", "F")
         pos = map_position(pos_code)
-        s_gp = int(s.get("gamesPlayed", 0))
+        s_gp = safe_int(s.get("gamesPlayed"))
         if s_gp == 0:
             continue
-        s_g = int(s.get("goals", 0))
-        s_a = int(s.get("assists", 0))
-        s_pts = int(s.get("points", s_g + s_a))
-        s_pm = int(s.get("plusMinus", 0))
+        s_g = safe_int(s.get("goals"))
+        s_a = safe_int(s.get("assists"))
+        s_pts = safe_int(s.get("points"), s_g + s_a)
+        s_pm = safe_int(s.get("plusMinus"))
         skaters.append(
             {
                 "id": pid,
@@ -324,11 +340,11 @@ def main():
                 "pts": s_pts,
                 "pm": s_pm,
                 "pgp": round(s_pts / max(s_gp, 1), 2),
-                "ppg": int(s.get("powerPlayGoals", 0)),
-                "gwg": int(s.get("gameWinningGoals", 0)),
-                "shots": int(s.get("shots", 0)),
-                "foPct": round(float(s.get("faceoffWinPctg", 0)) * 100, 1)
-                if s.get("faceoffWinPctg")
+                "ppg": safe_int(s.get("powerPlayGoals")),
+                "gwg": safe_int(s.get("gameWinningGoals")),
+                "shots": safe_int(s.get("shots")),
+                "foPct": round(safe_float(s.get("faceoffWinPctg")) * 100, 1)
+                if s.get("faceoffWinPctg") is not None
                 else None,
             }
         )
@@ -338,7 +354,7 @@ def main():
     goalies = []
     for g in club_stats.get("goalies", []):
         pid = g.get("playerId")
-        g_gp = int(g.get("gamesPlayed", 0))
+        g_gp = safe_int(g.get("gamesPlayed"))
         if g_gp == 0:
             continue
         fname = get_text(g.get("firstName"))
@@ -349,12 +365,12 @@ def main():
                 "num": jersey_map.get(pid, "--"),
                 "name": f"{fname} {lname}".strip(),
                 "gp": g_gp,
-                "w": int(g.get("wins", 0)),
-                "l": int(g.get("losses", 0)),
-                "otl": int(g.get("overtimeLosses", 0)),
-                "gaa": round(float(g.get("goalsAgainstAverage", 0)), 2),
-                "svPct": round(float(g.get("savePercentage", 0)), 3),
-                "so": int(g.get("shutouts", 0)),
+                "w": safe_int(g.get("wins")),
+                "l": safe_int(g.get("losses")),
+                "otl": safe_int(g.get("overtimeLosses")),
+                "gaa": round(safe_float(g.get("goalsAgainstAverage")), 2),
+                "svPct": round(safe_float(g.get("savePercentage")), 3),
+                "so": safe_int(g.get("shutouts")),
             }
         )
     goalies.sort(key=lambda x: (-x["gp"], -x["w"]))
@@ -471,21 +487,21 @@ def main():
 
     if goalies:
         g1 = goalies[0]
+        sv_str = f"{g1['svPct']:.3f}".lstrip("0")
         g_ranks = []
         r_w, t_w, _ = find_player_rank(wins_leaders, g1["id"])
-        r_gaa, t_gaa, _ = find_player_rank(gaa_leaders, g1["id"])
+        r_gaa, t_gaa, _ = find_player_rank(gaa_leaders, g1["id"], ascending=True)
         r_sv, t_sv, _ = find_player_rank(sv_leaders, g1["id"])
         if r_w and r_w <= 25:
             g_ranks.append({"label": f"{format_rank_label(r_w, t_w)} NHL Wins ({g1['w']})", "gold": r_w <= 10})
         if r_gaa and r_gaa <= 25:
             g_ranks.append({"label": f"{format_rank_label(r_gaa, t_gaa)} NHL GAA ({g1['gaa']:.2f})", "gold": r_gaa <= 15})
         if r_sv and r_sv <= 25:
-            g_ranks.append({"label": f"{format_rank_label(r_sv, t_sv)} NHL SV% ({f'{g1[\"svPct\"]:.3f}'.lstrip('0')})", "gold": r_sv <= 15})
+            g_ranks.append({"label": f"{format_rank_label(r_sv, t_sv)} NHL SV% ({sv_str})", "gold": r_sv <= 15})
         if not g_ranks:
             g_ranks.append({"label": f"{g1['w']}-{g1['l']}-{g1['otl']} Record", "gold": True})
             g_ranks.append({"label": f"{g1['gaa']:.2f} GAA", "gold": False})
 
-        sv_str = f"{g1['svPct']:.3f}".lstrip("0")
         w1_name = ""
         if wins_leaders:
             wl = wins_leaders[0]
