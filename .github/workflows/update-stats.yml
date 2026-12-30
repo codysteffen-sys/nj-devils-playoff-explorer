@@ -1,0 +1,39 @@
+name: Update NJ Devils Live NHL Stats
+
+on:
+  schedule:
+    # Runs automatically every morning at 11:00 UTC (6:00 AM EST / 7:00 AM EDT)
+    # after late West Coast NHL games have completed.
+    - cron: '0 11 * * *'
+  # Allows you to click "Run workflow" manually anytime in the GitHub Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-nhl-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest NHL stats & generate data.json
+        run: python scripts/fetch_nhl_data.py
+
+      - name: Commit and push updated data.json if changed
+        run: |
+          if [[ -n $(git status --porcelain data.json) ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data.json
+            git commit -m "chore(data): update NJ Devils NHL stats ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No stat changes detected; skipping commit."
+          fi
