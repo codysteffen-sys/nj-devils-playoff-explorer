@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAtUtc": "2026-12-30T16:25:16Z",
-    "snapshotDate": "Dec 30, 2026",
+    "updatedAtUtc": "2026-12-31T11:40:21Z",
+    "snapshotDate": "Dec 31, 2026",
     "seasonLabel": "2026\u201327",
     "seasonTableKey": "2026-27*",
     "lastGame": "Thru Dec 29 @ UTA (L 2\u20135)",
@@ -27,12 +27,12 @@
     "streak": "L5",
     "gfRank": 2,
     "gfRankOrdinal": "2nd",
-    "gaRank": 12,
-    "gaRankOrdinal": "12th",
-    "diffRank": 3,
-    "diffRankOrdinal": "3rd",
-    "ptsPctRank": 6,
-    "ptsPctRankOrdinal": "6th"
+    "gaRank": 10,
+    "gaRankOrdinal": "10th",
+    "diffRank": 4,
+    "diffRankOrdinal": "4th",
+    "ptsPctRank": 7,
+    "ptsPctRankOrdinal": "7th"
   },
   "metroStandings": [
     {
@@ -61,18 +61,6 @@
     },
     {
       "rk": 3,
-      "abbr": "NYI",
-      "name": "New York Islanders",
-      "gp": 39,
-      "w": 19,
-      "l": 13,
-      "otl": 7,
-      "pts": 45,
-      "diff": 2,
-      "isNJD": false
-    },
-    {
-      "rk": 4,
       "abbr": "NYR",
       "name": "New York Rangers",
       "gp": 40,
@@ -84,15 +72,27 @@
       "isNJD": false
     },
     {
+      "rk": 4,
+      "abbr": "NYI",
+      "name": "New York Islanders",
+      "gp": 40,
+      "w": 19,
+      "l": 14,
+      "otl": 7,
+      "pts": 45,
+      "diff": 0,
+      "isNJD": false
+    },
+    {
       "rk": 5,
       "abbr": "WSH",
       "name": "Washington Capitals",
-      "gp": 36,
-      "w": 21,
+      "gp": 37,
+      "w": 22,
       "l": 15,
       "otl": 0,
-      "pts": 42,
-      "diff": 13,
+      "pts": 44,
+      "diff": 15,
       "isNJD": false
     },
     {
@@ -406,7 +406,7 @@
           "gold": true
         },
         {
-          "label": "T-21st NHL Goals (18)",
+          "label": "T-22nd NHL Goals (18)",
           "gold": false
         },
         {
@@ -414,7 +414,7 @@
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 1.27 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 1.27 P/GP"
     },
     {
       "num": "81",
@@ -424,19 +424,19 @@
       "statLine": "41 GP | 16 G, 22 A, 38 PTS (+19)",
       "ranks": [
         {
-          "label": "T-42nd NHL Points (38)",
+          "label": "T-43rd NHL Points (38)",
           "gold": false
         },
         {
-          "label": "T-31st NHL Goals (16)",
+          "label": "T-32nd NHL Goals (16)",
           "gold": false
         },
         {
-          "label": "T-19th NHL +/- (+19)",
+          "label": "T-20th NHL +/- (+19)",
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.93 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.93 P/GP"
     },
     {
       "num": "13",
@@ -452,13 +452,9 @@
         {
           "label": "T-8th NHL PP Goals (8)",
           "gold": true
-        },
-        {
-          "label": "T-50th NHL Points (36)",
-          "gold": false
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.88 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.88 P/GP"
     },
     {
       "num": "43",
@@ -468,11 +464,11 @@
       "statLine": "40 GP | 14 G, 15 A, 29 PTS (+27)",
       "ranks": [
         {
-          "label": "T-6th NHL +/- (+27)",
+          "label": "6th NHL +/- (+27)",
           "gold": true
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.72 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.72 P/GP"
     },
     {
       "num": "37",
@@ -482,11 +478,11 @@
       "statLine": "23 GP | 16-6-0 | 2.57 GAA | .901 SV% | 1 SO",
       "ranks": [
         {
-          "label": "T-7th NHL Wins (16)",
+          "label": "T-8th NHL Wins (16)",
           "gold": true
         },
         {
-          "label": "15th NHL GAA (2.57)",
+          "label": "14th NHL GAA (2.57)",
           "gold": true
         },
         {
@@ -504,11 +500,11 @@
       "statLine": "41 GP | 16 G, 13 A, 29 PTS (+9)",
       "ranks": [
         {
-          "label": "T-31st NHL Goals (16)",
+          "label": "T-32nd NHL Goals (16)",
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (87) \u00b7 0.71 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.71 P/GP"
     }
   ],
   "nhlBenchmarks": {
@@ -519,17 +515,17 @@
       "items": [
         {
           "label": "Connor McDavid (EDM)",
-          "val": 87,
+          "val": 89,
           "njd": false
         },
         {
           "label": "Leon Draisaitl (EDM)",
-          "val": 73,
+          "val": 74,
           "njd": false
         },
         {
           "label": "Evan Bouchard (EDM)",
-          "val": 59,
+          "val": 61,
           "njd": false
         },
         {
@@ -566,7 +562,7 @@
       "items": [
         {
           "label": "Evan Bouchard (EDM)",
-          "val": 15,
+          "val": 16,
           "njd": false
         },
         {
@@ -659,6 +655,11 @@
           "njd": false
         },
         {
+          "label": "Devon Levi (EDM)",
+          "val": 20,
+          "njd": false
+        },
+        {
           "label": "Jake Oettinger (DAL)",
           "val": 19,
           "njd": false
@@ -669,13 +670,8 @@
           "njd": false
         },
         {
-          "label": "Devon Levi (EDM)",
-          "val": 19,
-          "njd": false
-        },
-        {
           "label": "Logan Thompson (WSH)",
-          "val": 17,
+          "val": 18,
           "njd": false
         },
         {
