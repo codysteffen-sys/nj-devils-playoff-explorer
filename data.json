@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAtUtc": "2026-12-31T11:40:21Z",
-    "snapshotDate": "Dec 31, 2026",
+    "updatedAtUtc": "2027-01-01T11:39:14Z",
+    "snapshotDate": "Jan 1, 2027",
     "seasonLabel": "2026\u201327",
     "seasonTableKey": "2026-27*",
     "lastGame": "Thru Dec 29 @ UTA (L 2\u20135)",
@@ -31,20 +31,20 @@
     "gaRankOrdinal": "10th",
     "diffRank": 4,
     "diffRankOrdinal": "4th",
-    "ptsPctRank": 7,
-    "ptsPctRankOrdinal": "7th"
+    "ptsPctRank": 6,
+    "ptsPctRankOrdinal": "6th"
   },
   "metroStandings": [
     {
       "rk": 1,
       "abbr": "CAR",
       "name": "Carolina Hurricanes",
-      "gp": 39,
-      "w": 30,
+      "gp": 40,
+      "w": 31,
       "l": 6,
       "otl": 3,
-      "pts": 63,
-      "diff": 79,
+      "pts": 65,
+      "diff": 81,
       "isNJD": false
     },
     {
@@ -63,16 +63,28 @@
       "rk": 3,
       "abbr": "NYR",
       "name": "New York Rangers",
-      "gp": 40,
-      "w": 21,
+      "gp": 41,
+      "w": 22,
       "l": 16,
       "otl": 3,
-      "pts": 45,
-      "diff": -10,
+      "pts": 47,
+      "diff": -9,
       "isNJD": false
     },
     {
       "rk": 4,
+      "abbr": "WSH",
+      "name": "Washington Capitals",
+      "gp": 38,
+      "w": 23,
+      "l": 15,
+      "otl": 0,
+      "pts": 46,
+      "diff": 20,
+      "isNJD": false
+    },
+    {
+      "rk": 5,
       "abbr": "NYI",
       "name": "New York Islanders",
       "gp": 40,
@@ -84,27 +96,15 @@
       "isNJD": false
     },
     {
-      "rk": 5,
-      "abbr": "WSH",
-      "name": "Washington Capitals",
-      "gp": 37,
-      "w": 22,
-      "l": 15,
-      "otl": 0,
-      "pts": 44,
-      "diff": 15,
-      "isNJD": false
-    },
-    {
       "rk": 6,
       "abbr": "CBJ",
       "name": "Columbus Blue Jackets",
-      "gp": 39,
+      "gp": 40,
       "w": 19,
-      "l": 18,
+      "l": 19,
       "otl": 2,
       "pts": 40,
-      "diff": -18,
+      "diff": -23,
       "isNJD": false
     },
     {
@@ -123,12 +123,12 @@
       "rk": 8,
       "abbr": "PIT",
       "name": "Pittsburgh Penguins",
-      "gp": 39,
+      "gp": 40,
       "w": 15,
-      "l": 21,
+      "l": 22,
       "otl": 3,
       "pts": 33,
-      "diff": -21,
+      "diff": -24,
       "isNJD": false
     }
   ],
@@ -398,7 +398,7 @@
       "statLine": "41 GP | 18 G, 34 A, 52 PTS (+17)",
       "ranks": [
         {
-          "label": "T-6th NHL Points (52)",
+          "label": "7th NHL Points (52)",
           "gold": true
         },
         {
@@ -406,11 +406,7 @@
           "gold": true
         },
         {
-          "label": "T-22nd NHL Goals (18)",
-          "gold": false
-        },
-        {
-          "label": "T-25th NHL +/- (+17)",
+          "label": "T-23rd NHL Goals (18)",
           "gold": false
         }
       ],
@@ -424,15 +420,15 @@
       "statLine": "41 GP | 16 G, 22 A, 38 PTS (+19)",
       "ranks": [
         {
-          "label": "T-43rd NHL Points (38)",
+          "label": "T-45th NHL Points (38)",
           "gold": false
         },
         {
-          "label": "T-32nd NHL Goals (16)",
+          "label": "T-33rd NHL Goals (16)",
           "gold": false
         },
         {
-          "label": "T-20th NHL +/- (+19)",
+          "label": "T-21st NHL +/- (+19)",
           "gold": false
         }
       ],
@@ -446,7 +442,7 @@
       "statLine": "41 GP | 20 G, 16 A, 36 PTS (+13)",
       "ranks": [
         {
-          "label": "T-11th NHL Goals (20)",
+          "label": "T-13th NHL Goals (20)",
           "gold": true
         },
         {
@@ -464,7 +460,7 @@
       "statLine": "40 GP | 14 G, 15 A, 29 PTS (+27)",
       "ranks": [
         {
-          "label": "6th NHL +/- (+27)",
+          "label": "T-6th NHL +/- (+27)",
           "gold": true
         }
       ],
@@ -482,7 +478,7 @@
           "gold": true
         },
         {
-          "label": "14th NHL GAA (2.57)",
+          "label": "15th NHL GAA (2.57)",
           "gold": true
         },
         {
@@ -490,7 +486,7 @@
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Wins: Wallstedt (20) \u00b7 NJD #1 Starter (23 GP)"
+      "benchmark": "NHL #1 Wins: Kochetkov (21) \u00b7 NJD #1 Starter (23 GP)"
     },
     {
       "num": "28",
@@ -500,7 +496,7 @@
       "statLine": "41 GP | 16 G, 13 A, 29 PTS (+9)",
       "ranks": [
         {
-          "label": "T-32nd NHL Goals (16)",
+          "label": "T-33rd NHL Goals (16)",
           "gold": false
         }
       ],
@@ -540,7 +536,7 @@
         },
         {
           "label": "Sebastian Aho (CAR)",
-          "val": 52,
+          "val": 53,
           "njd": false
         },
         {
@@ -550,7 +546,7 @@
         },
         {
           "label": "Kyle Connor (WPG)",
-          "val": 48,
+          "val": 49,
           "njd": false
         }
       ]
@@ -567,7 +563,7 @@
         },
         {
           "label": "Cole Hutson (WSH)",
-          "val": 14,
+          "val": 15,
           "njd": false
         },
         {
@@ -629,7 +625,7 @@
         },
         {
           "label": "Wyatt Johnston (DAL)",
-          "val": 21,
+          "val": 23,
           "njd": false
         },
         {
@@ -645,12 +641,17 @@
       "unit": "W",
       "items": [
         {
+          "label": "Pyotr Kochetkov (CAR)",
+          "val": 21,
+          "njd": false
+        },
+        {
           "label": "Jesper Wallstedt (MIN)",
           "val": 20,
           "njd": false
         },
         {
-          "label": "Pyotr Kochetkov (CAR)",
+          "label": "Linus Ullmark (OTT)",
           "val": 20,
           "njd": false
         },
@@ -661,11 +662,6 @@
         },
         {
           "label": "Jake Oettinger (DAL)",
-          "val": 19,
-          "njd": false
-        },
-        {
-          "label": "Linus Ullmark (OTT)",
           "val": 19,
           "njd": false
         },
