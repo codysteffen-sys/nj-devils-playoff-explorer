@@ -1,38 +1,38 @@
 {
   "meta": {
-    "updatedAtUtc": "2027-01-01T11:39:14Z",
-    "snapshotDate": "Jan 1, 2027",
+    "updatedAtUtc": "2027-01-02T11:27:04Z",
+    "snapshotDate": "Jan 2, 2027",
     "seasonLabel": "2026\u201327",
     "seasonTableKey": "2026-27*",
-    "lastGame": "Thru Dec 29 @ UTA (L 2\u20135)",
-    "nextGame": "Fri, Jan 1 @ ANA",
+    "lastGame": "Thru Jan 1 @ ANA (L 1\u20133)",
+    "nextGame": "Sat, Jan 2 @ LAK",
     "source": "NHL Web API (api-web.nhle.com)"
   },
   "njd": {
-    "gp": 41,
-    "remGp": 41,
+    "gp": 42,
+    "remGp": 40,
     "w": 27,
-    "l": 14,
+    "l": 15,
     "otl": 0,
     "pts": 54,
-    "ptsPct": 0.659,
-    "pacePts": 108,
-    "gf": 156,
-    "ga": 120,
-    "gfg": 3.8,
+    "ptsPct": 0.643,
+    "pacePts": 105,
+    "gf": 157,
+    "ga": 123,
+    "gfg": 3.74,
     "gag": 2.93,
-    "diff": 36,
+    "diff": 34,
     "divRank": 2,
     "divRankOrdinal": "2nd",
-    "streak": "L5",
+    "streak": "L6",
     "gfRank": 2,
     "gfRankOrdinal": "2nd",
-    "gaRank": 10,
-    "gaRankOrdinal": "10th",
+    "gaRank": 11,
+    "gaRankOrdinal": "11th",
     "diffRank": 4,
     "diffRankOrdinal": "4th",
-    "ptsPctRank": 6,
-    "ptsPctRankOrdinal": "6th"
+    "ptsPctRank": 8,
+    "ptsPctRankOrdinal": "8th"
   },
   "metroStandings": [
     {
@@ -51,12 +51,12 @@
       "rk": 2,
       "abbr": "NJD",
       "name": "New Jersey Devils",
-      "gp": 41,
+      "gp": 42,
       "w": 27,
-      "l": 14,
+      "l": 15,
       "otl": 0,
       "pts": 54,
-      "diff": 36,
+      "diff": 34,
       "isNJD": true
     },
     {
@@ -111,24 +111,24 @@
       "rk": 7,
       "abbr": "PHI",
       "name": "Philadelphia Flyers",
-      "gp": 41,
-      "w": 15,
+      "gp": 42,
+      "w": 16,
       "l": 19,
       "otl": 7,
-      "pts": 37,
-      "diff": -19,
+      "pts": 39,
+      "diff": -18,
       "isNJD": false
     },
     {
       "rk": 8,
       "abbr": "PIT",
       "name": "Pittsburgh Penguins",
-      "gp": 40,
+      "gp": 41,
       "w": 15,
-      "l": 22,
+      "l": 23,
       "otl": 3,
       "pts": 33,
-      "diff": -24,
+      "diff": -27,
       "isNJD": false
     }
   ],
@@ -137,117 +137,117 @@
       "name": "Jack Hughes",
       "pos": "C",
       "group": "F",
-      "gp": 41,
+      "gp": 42,
       "g": 18,
-      "a": 34,
-      "pts": 52,
-      "pm": 17,
-      "pgp": 1.27
+      "a": 35,
+      "pts": 53,
+      "pm": 16,
+      "pgp": 1.26
     },
     {
       "name": "Arseny Gritsyuk",
       "pos": "RW",
       "group": "F",
-      "gp": 41,
+      "gp": 42,
       "g": 16,
       "a": 22,
       "pts": 38,
-      "pm": 19,
-      "pgp": 0.93
+      "pm": 17,
+      "pgp": 0.9
     },
     {
       "name": "Nico Hischier",
       "pos": "C",
       "group": "F",
-      "gp": 41,
+      "gp": 42,
       "g": 20,
       "a": 16,
       "pts": 36,
-      "pm": 13,
-      "pgp": 0.88
+      "pm": 11,
+      "pgp": 0.86
     },
     {
       "name": "Timo Meier",
       "pos": "RW",
       "group": "F",
-      "gp": 41,
-      "g": 16,
+      "gp": 42,
+      "g": 17,
       "a": 13,
-      "pts": 29,
-      "pm": 9,
+      "pts": 30,
+      "pm": 8,
       "pgp": 0.71
     },
     {
       "name": "Luke Hughes",
       "pos": "D",
       "group": "D",
-      "gp": 40,
+      "gp": 41,
       "g": 14,
-      "a": 15,
-      "pts": 29,
-      "pm": 27,
-      "pgp": 0.72
+      "a": 16,
+      "pts": 30,
+      "pm": 26,
+      "pgp": 0.73
     },
     {
       "name": "Luke Evangelista",
       "pos": "RW",
       "group": "F",
-      "gp": 38,
+      "gp": 39,
       "g": 9,
       "a": 20,
       "pts": 29,
-      "pm": 11,
-      "pgp": 0.76
+      "pm": 9,
+      "pgp": 0.74
     },
     {
       "name": "Jesper Bratt",
       "pos": "LW",
       "group": "F",
-      "gp": 36,
+      "gp": 37,
       "g": 4,
       "a": 22,
       "pts": 26,
       "pm": 4,
-      "pgp": 0.72
+      "pgp": 0.7
     },
     {
       "name": "Connor Brown",
       "pos": "RW",
       "group": "F",
-      "gp": 33,
+      "gp": 34,
       "g": 14,
       "a": 11,
       "pts": 25,
       "pm": 13,
-      "pgp": 0.76
+      "pgp": 0.74
     },
     {
       "name": "Dougie Hamilton",
       "pos": "D",
       "group": "D",
-      "gp": 41,
+      "gp": 42,
       "g": 3,
       "a": 15,
       "pts": 18,
       "pm": 1,
-      "pgp": 0.44
+      "pgp": 0.43
     },
     {
       "name": "Jesper Boqvist",
       "pos": "C",
       "group": "F",
-      "gp": 39,
+      "gp": 40,
       "g": 8,
       "a": 8,
       "pts": 16,
       "pm": 5,
-      "pgp": 0.41
+      "pgp": 0.4
     },
     {
       "name": "Evan Rodrigues",
       "pos": "C",
       "group": "F",
-      "gp": 39,
+      "gp": 40,
       "g": 8,
       "a": 7,
       "pts": 15,
@@ -258,23 +258,23 @@
       "name": "Jonas Siegenthaler",
       "pos": "D",
       "group": "D",
-      "gp": 41,
+      "gp": 42,
       "g": 1,
       "a": 13,
       "pts": 14,
       "pm": 13,
-      "pgp": 0.34
+      "pgp": 0.33
     },
     {
       "name": "Anthony Mantha",
       "pos": "RW",
       "group": "F",
-      "gp": 26,
+      "gp": 27,
       "g": 6,
       "a": 5,
       "pts": 11,
       "pm": -8,
-      "pgp": 0.42
+      "pgp": 0.41
     },
     {
       "name": "Brett Pesce",
@@ -291,7 +291,7 @@
       "name": "Cody Glass",
       "pos": "C",
       "group": "F",
-      "gp": 34,
+      "gp": 35,
       "g": 3,
       "a": 6,
       "pts": 9,
@@ -302,11 +302,11 @@
       "name": "Declan Chisholm",
       "pos": "D",
       "group": "D",
-      "gp": 38,
+      "gp": 39,
       "g": 4,
       "a": 4,
       "pts": 8,
-      "pm": 5,
+      "pm": 4,
       "pgp": 0.21
     },
     {
@@ -324,12 +324,12 @@
       "name": "Amadeus Lombardi",
       "pos": "C",
       "group": "F",
-      "gp": 32,
+      "gp": 33,
       "g": 0,
       "a": 7,
       "pts": 7,
       "pm": -2,
-      "pgp": 0.22
+      "pgp": 0.21
     },
     {
       "name": "Stefan Noesen",
@@ -358,11 +358,11 @@
     {
       "num": "37",
       "name": "Connor Hellebuyck",
-      "gp": 23,
+      "gp": 24,
       "w": 16,
-      "l": 6,
+      "l": 7,
       "otl": 0,
-      "gaa": 2.57,
+      "gaa": 2.55,
       "svPct": 0.901,
       "so": 1
     },
@@ -395,14 +395,14 @@
       "name": "Jack Hughes",
       "role": "C \u00b7 Team Scoring Leader",
       "cat": "F",
-      "statLine": "41 GP | 18 G, 34 A, 52 PTS (+17)",
+      "statLine": "42 GP | 18 G, 35 A, 53 PTS (+16)",
       "ranks": [
         {
-          "label": "7th NHL Points (52)",
+          "label": "T-6th NHL Points (53)",
           "gold": true
         },
         {
-          "label": "T-10th NHL Assists (34)",
+          "label": "T-10th NHL Assists (35)",
           "gold": true
         },
         {
@@ -410,36 +410,36 @@
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 1.27 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 1.26 P/GP"
     },
     {
       "num": "81",
       "name": "Arseny Gritsyuk",
       "role": "RW \u00b7 Top-Six Catalyst",
       "cat": "F",
-      "statLine": "41 GP | 16 G, 22 A, 38 PTS (+19)",
+      "statLine": "42 GP | 16 G, 22 A, 38 PTS (+17)",
       "ranks": [
         {
           "label": "T-45th NHL Points (38)",
           "gold": false
         },
         {
-          "label": "T-33rd NHL Goals (16)",
+          "label": "T-35th NHL Goals (16)",
           "gold": false
         },
         {
-          "label": "T-21st NHL +/- (+19)",
+          "label": "T-25th NHL +/- (+17)",
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.93 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.90 P/GP"
     },
     {
       "num": "13",
       "name": "Nico Hischier",
       "role": "C \u00b7 Core Forward",
       "cat": "F",
-      "statLine": "41 GP | 20 G, 16 A, 36 PTS (+13)",
+      "statLine": "42 GP | 20 G, 16 A, 36 PTS (+11)",
       "ranks": [
         {
           "label": "T-13th NHL Goals (20)",
@@ -450,35 +450,35 @@
           "gold": true
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.88 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.86 P/GP"
     },
     {
       "num": "43",
       "name": "Luke Hughes",
       "role": "D \u00b7 Top Defenseman",
       "cat": "D",
-      "statLine": "40 GP | 14 G, 15 A, 29 PTS (+27)",
+      "statLine": "41 GP | 14 G, 16 A, 30 PTS (+26)",
       "ranks": [
         {
-          "label": "T-6th NHL +/- (+27)",
+          "label": "T-7th NHL +/- (+26)",
           "gold": true
         }
       ],
-      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.72 P/GP"
+      "benchmark": "NHL #1 Points: C. McDavid (89) \u00b7 0.73 P/GP"
     },
     {
       "num": "37",
       "name": "Connor Hellebuyck",
       "role": "G \u00b7 Starting Goalie",
       "cat": "G",
-      "statLine": "23 GP | 16-6-0 | 2.57 GAA | .901 SV% | 1 SO",
+      "statLine": "24 GP | 16-7-0 | 2.55 GAA | .901 SV% | 1 SO",
       "ranks": [
         {
           "label": "T-8th NHL Wins (16)",
           "gold": true
         },
         {
-          "label": "15th NHL GAA (2.57)",
+          "label": "15th NHL GAA (2.55)",
           "gold": true
         },
         {
@@ -486,17 +486,17 @@
           "gold": false
         }
       ],
-      "benchmark": "NHL #1 Wins: Kochetkov (21) \u00b7 NJD #1 Starter (23 GP)"
+      "benchmark": "NHL #1 Wins: Wallstedt (21) \u00b7 NJD #1 Starter (24 GP)"
     },
     {
       "num": "28",
       "name": "Timo Meier",
       "role": "RW \u00b7 Key Contributor",
       "cat": "F",
-      "statLine": "41 GP | 16 G, 13 A, 29 PTS (+9)",
+      "statLine": "42 GP | 17 G, 13 A, 30 PTS (+8)",
       "ranks": [
         {
-          "label": "T-33rd NHL Goals (16)",
+          "label": "T-28th NHL Goals (17)",
           "gold": false
         }
       ],
@@ -526,7 +526,7 @@
         },
         {
           "label": "Kirill Kaprizov (MIN)",
-          "val": 58,
+          "val": 60,
           "njd": false
         },
         {
@@ -541,12 +541,12 @@
         },
         {
           "label": "Jack Hughes (NJD)",
-          "val": 52,
+          "val": 53,
           "njd": true
         },
         {
-          "label": "Kyle Connor (WPG)",
-          "val": 49,
+          "label": "Matthew Tkachuk (FLA)",
+          "val": 50,
           "njd": false
         }
       ]
@@ -577,13 +577,13 @@
           "njd": false
         },
         {
-          "label": "Devon Toews (COL)",
+          "label": "Quinn Hughes (MIN)",
           "val": 12,
           "njd": false
         },
         {
-          "label": "Quinn Hughes (MIN)",
-          "val": 10,
+          "label": "Devon Toews (COL)",
+          "val": 12,
           "njd": false
         }
       ]
@@ -641,13 +641,13 @@
       "unit": "W",
       "items": [
         {
-          "label": "Pyotr Kochetkov (CAR)",
+          "label": "Jesper Wallstedt (MIN)",
           "val": 21,
           "njd": false
         },
         {
-          "label": "Jesper Wallstedt (MIN)",
-          "val": 20,
+          "label": "Pyotr Kochetkov (CAR)",
+          "val": 21,
           "njd": false
         },
         {
